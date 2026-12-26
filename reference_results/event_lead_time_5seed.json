@@ -1,0 +1,4289 @@
+{
+  "n_episodes": 27,
+  "episodes": [
+    {
+      "region": "SCS",
+      "ep_id": "SCS_1",
+      "onset": "2016-05-26",
+      "end": "2016-10-07",
+      "duration_days": 135,
+      "peak_area": 0.36
+    },
+    {
+      "region": "SCS",
+      "ep_id": "SCS_2",
+      "onset": "2017-06-25",
+      "end": "2017-08-31",
+      "duration_days": 68,
+      "peak_area": 0.24
+    },
+    {
+      "region": "SCS",
+      "ep_id": "SCS_3",
+      "onset": "2019-07-05",
+      "end": "2019-08-16",
+      "duration_days": 43,
+      "peak_area": 0.19333333333333333
+    },
+    {
+      "region": "SCS",
+      "ep_id": "SCS_4",
+      "onset": "2020-06-11",
+      "end": "2020-11-01",
+      "duration_days": 144,
+      "peak_area": 0.4266666666666667
+    },
+    {
+      "region": "SCS",
+      "ep_id": "SCS_5",
+      "onset": "2022-08-06",
+      "end": "2022-11-05",
+      "duration_days": 92,
+      "peak_area": 0.25333333333333335
+    },
+    {
+      "region": "SCS",
+      "ep_id": "SCS_6",
+      "onset": "2024-05-19",
+      "end": "2024-11-08",
+      "duration_days": 174,
+      "peak_area": 0.68
+    },
+    {
+      "region": "CT",
+      "ep_id": "CT_1",
+      "onset": "2016-01-17",
+      "end": "2016-07-05",
+      "duration_days": 171,
+      "peak_area": 0.3978494623655914
+    },
+    {
+      "region": "CT",
+      "ep_id": "CT_2",
+      "onset": "2019-12-27",
+      "end": "2020-03-14",
+      "duration_days": 79,
+      "peak_area": 0.3010752688172043
+    },
+    {
+      "region": "CT",
+      "ep_id": "CT_3",
+      "onset": "2024-05-31",
+      "end": "2024-06-22",
+      "duration_days": 23,
+      "peak_area": 0.16129032258064516
+    },
+    {
+      "region": "CT",
+      "ep_id": "CT_4",
+      "onset": "2024-11-30",
+      "end": "2025-02-04",
+      "duration_days": 67,
+      "peak_area": 0.25806451612903225
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_1",
+      "onset": "2016-02-21",
+      "end": "2016-05-17",
+      "duration_days": 87,
+      "peak_area": 0.43478260869565216
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_2",
+      "onset": "2017-01-26",
+      "end": "2017-05-10",
+      "duration_days": 105,
+      "peak_area": 0.8043478260869565
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_3",
+      "onset": "2020-02-12",
+      "end": "2020-05-17",
+      "duration_days": 96,
+      "peak_area": 0.8478260869565217
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_4",
+      "onset": "2021-01-06",
+      "end": "2021-05-02",
+      "duration_days": 117,
+      "peak_area": 0.5434782608695652
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_5",
+      "onset": "2022-02-03",
+      "end": "2022-05-26",
+      "duration_days": 113,
+      "peak_area": 0.717391304347826
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_6",
+      "onset": "2023-02-03",
+      "end": "2023-02-19",
+      "duration_days": 17,
+      "peak_area": 0.15217391304347827
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_7",
+      "onset": "2024-01-31",
+      "end": "2024-05-15",
+      "duration_days": 106,
+      "peak_area": 0.8695652173913043
+    },
+    {
+      "region": "GBR",
+      "ep_id": "GBR_8",
+      "onset": "2025-01-10",
+      "end": "2025-05-15",
+      "duration_days": 126,
+      "peak_area": 0.8478260869565217
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_1",
+      "onset": "2016-09-22",
+      "end": "2017-01-08",
+      "duration_days": 109,
+      "peak_area": 0.44933920704845814
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_2",
+      "onset": "2017-09-09",
+      "end": "2017-12-02",
+      "duration_days": 85,
+      "peak_area": 0.44933920704845814
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_3",
+      "onset": "2019-09-23",
+      "end": "2019-12-25",
+      "duration_days": 94,
+      "peak_area": 0.6211453744493393
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_4",
+      "onset": "2020-09-11",
+      "end": "2020-12-13",
+      "duration_days": 94,
+      "peak_area": 0.6079295154185022
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_5",
+      "onset": "2021-09-27",
+      "end": "2021-12-18",
+      "duration_days": 83,
+      "peak_area": 0.32599118942731276
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_6",
+      "onset": "2022-09-23",
+      "end": "2022-11-17",
+      "duration_days": 56,
+      "peak_area": 0.21585903083700442
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_7",
+      "onset": "2023-07-13",
+      "end": "2024-01-16",
+      "duration_days": 188,
+      "peak_area": 0.9955947136563876
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_8",
+      "onset": "2024-06-13",
+      "end": "2025-02-02",
+      "duration_days": 235,
+      "peak_area": 0.973568281938326
+    },
+    {
+      "region": "CAR",
+      "ep_id": "CAR_9",
+      "onset": "2025-08-28",
+      "end": "2025-12-29",
+      "duration_days": 124,
+      "peak_area": 0.8942731277533039
+    }
+  ],
+  "models": {
+    "variance_norm": {
+      "combined_detected": 27,
+      "combined_median_lw": 63.0,
+      "combined_iqr_lw": [
+        30.5,
+        81.5
+      ],
+      "combined_ge_14d": 24,
+      "combined_ge_28d": 21,
+      "combined_ge_56d": 16,
+      "combined_ge_84d": 6,
+      "by_horizon": {
+        "28": {
+          "detected_window": 27,
+          "detected_first_week": 12,
+          "median_lw": 21.0,
+          "iqr_lw": [
+            14.5,
+            26.5
+          ],
+          "ge_14d": 21,
+          "ge_28d": 6,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.08493695620010476,
+          "episode_far": 0.1,
+          "episode_fp_total": [
+            3,
+            30
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.9037,
+            "far_20": 0.9473,
+            "far_30": 0.9687,
+            "far_40": 0.9789
+          }
+        },
+        "56": {
+          "detected_window": 18,
+          "detected_first_week": 8,
+          "median_lw": 44.5,
+          "iqr_lw": [
+            34.25,
+            55.25
+          ],
+          "ge_14d": 18,
+          "ge_28d": 18,
+          "ge_56d": 5,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.21143516144984037,
+          "episode_far": 0.25,
+          "episode_fp_total": [
+            9,
+            36
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.6665,
+            "far_20": 0.7648,
+            "far_30": 0.8347,
+            "far_40": 0.8992
+          }
+        },
+        "84": {
+          "detected_window": 16,
+          "detected_first_week": 8,
+          "median_lw": 78.5,
+          "iqr_lw": [
+            65.25,
+            84.0
+          ],
+          "ge_14d": 16,
+          "ge_28d": 16,
+          "ge_56d": 16,
+          "ge_84d": 6,
+          "issue_far_mean_4reg": 0.41434804429400357,
+          "episode_far": 0.2727272727272727,
+          "episode_fp_total": [
+            9,
+            33
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.2938,
+            "far_20": 0.4105,
+            "far_30": 0.6152,
+            "far_40": 0.8085
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.1995721271393643
+          },
+          "56": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.31787496331083065
+          },
+          "84": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3993576017130621
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.08044692737430167
+          },
+          "56": {
+            "detected": 18,
+            "n_ep": 27,
+            "pooled_issue_far": 0.17306155075939247
+          },
+          "84": {
+            "detected": 16,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3124754033844943
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 26,
+            "n_ep": 27,
+            "pooled_issue_far": 0.02750225428313796
+          },
+          "56": {
+            "detected": 14,
+            "n_ep": 27,
+            "pooled_issue_far": 0.09353233830845771
+          },
+          "84": {
+            "detected": 12,
+            "n_ep": 27,
+            "pooled_issue_far": 0.23842999414176919
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 22,
+            "n_ep": 27,
+            "pooled_issue_far": 0.013691128148959474
+          },
+          "56": {
+            "detected": 9,
+            "n_ep": 27,
+            "pooled_issue_far": 0.05012690355329949
+          },
+          "84": {
+            "detected": 7,
+            "n_ep": 27,
+            "pooled_issue_far": 0.1685012701100762
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 19,
+            "n_ep": 27,
+            "pooled_issue_far": 0.010276172125883108
+          },
+          "56": {
+            "detected": 9,
+            "n_ep": 27,
+            "pooled_issue_far": 0.03220973782771536
+          },
+          "84": {
+            "detected": 4,
+            "n_ep": 27,
+            "pooled_issue_far": 0.10772578890097932
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 16,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 29,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 29
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 14,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 14
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 50,
+          "lead_56_firstwk_lw": 50,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 31,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 63,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 63
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 49,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 49
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 15
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 7,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 7
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 32,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 32
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 16,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 16
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 80,
+          "lead_84_firstwk_lw": 80,
+          "best_lw": 80
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 22,
+          "lead_28_firstwk_lw": 22,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 70,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 70
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 66,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 66
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 34,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 61,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 61
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 38,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 60,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 60
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 50,
+          "lead_56_firstwk_lw": 50,
+          "lead_84_lw": 70,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 70
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 19,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 53,
+          "lead_56_firstwk_lw": 53,
+          "lead_84_lw": 63,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 63
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 40,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 77,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 77
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 35,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 35
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 21,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 33,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 33
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 21,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 36,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        }
+      ]
+    },
+    "basin_eof10": {
+      "combined_detected": 26,
+      "combined_median_lw": 66.5,
+      "combined_iqr_lw": [
+        36.0,
+        84.0
+      ],
+      "combined_ge_14d": 23,
+      "combined_ge_28d": 21,
+      "combined_ge_56d": 17,
+      "combined_ge_84d": 8,
+      "by_horizon": {
+        "28": {
+          "detected_window": 26,
+          "detected_first_week": 14,
+          "median_lw": 22.5,
+          "iqr_lw": [
+            13.5,
+            28.0
+          ],
+          "ge_14d": 19,
+          "ge_28d": 8,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.08603664226793913,
+          "episode_far": 0.13333333333333333,
+          "episode_fp_total": [
+            4,
+            30
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.8953,
+            "far_20": 0.9415,
+            "far_30": 0.9629,
+            "far_40": 0.9782
+          }
+        },
+        "56": {
+          "detected_window": 18,
+          "detected_first_week": 8,
+          "median_lw": 42.5,
+          "iqr_lw": [
+            35.25,
+            55.5
+          ],
+          "ge_14d": 18,
+          "ge_28d": 18,
+          "ge_56d": 5,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.22134017670841746,
+          "episode_far": 0.23529411764705882,
+          "episode_fp_total": [
+            8,
+            34
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.6491,
+            "far_20": 0.7601,
+            "far_30": 0.8213,
+            "far_40": 0.881
+          }
+        },
+        "84": {
+          "detected_window": 17,
+          "detected_first_week": 10,
+          "median_lw": 82.0,
+          "iqr_lw": [
+            68.0,
+            84.0
+          ],
+          "ge_14d": 17,
+          "ge_28d": 17,
+          "ge_56d": 17,
+          "ge_84d": 8,
+          "issue_far_mean_4reg": 0.4053751456829753,
+          "episode_far": 0.35135135135135137,
+          "episode_fp_total": [
+            13,
+            37
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.2539,
+            "far_20": 0.3969,
+            "far_30": 0.6031,
+            "far_40": 0.7839
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.19414147709566842
+          },
+          "56": {
+            "detected": 23,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3025107164727495
+          },
+          "84": {
+            "detected": 22,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3929284288565726
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 26,
+            "n_ep": 27,
+            "pooled_issue_far": 0.081203007518797
+          },
+          "56": {
+            "detected": 18,
+            "n_ep": 27,
+            "pooled_issue_far": 0.17262388302193338
+          },
+          "84": {
+            "detected": 17,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2998740025199496
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 26,
+            "n_ep": 27,
+            "pooled_issue_far": 0.03063063063063063
+          },
+          "56": {
+            "detected": 16,
+            "n_ep": 27,
+            "pooled_issue_far": 0.10075187969924812
+          },
+          "84": {
+            "detected": 13,
+            "n_ep": 27,
+            "pooled_issue_far": 0.22994652406417113
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.018121911037891267
+          },
+          "56": {
+            "detected": 12,
+            "n_ep": 27,
+            "pooled_issue_far": 0.06666666666666667
+          },
+          "84": {
+            "detected": 9,
+            "n_ep": 27,
+            "pooled_issue_far": 0.18887980376124286
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 19,
+            "n_ep": 27,
+            "pooled_issue_far": 0.011531069827033953
+          },
+          "56": {
+            "detected": 8,
+            "n_ep": 27,
+            "pooled_issue_far": 0.03755522827687776
+          },
+          "84": {
+            "detected": 5,
+            "n_ep": 27,
+            "pooled_issue_far": 0.14799588900308325
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 16,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 16
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 16,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 16
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 50,
+          "lead_56_firstwk_lw": 50,
+          "lead_84_lw": 78,
+          "lead_84_firstwk_lw": 78,
+          "best_lw": 78
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 24,
+          "lead_28_firstwk_lw": 24,
+          "lead_56_lw": 28,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 72,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 72
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 45,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 45
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 31,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 31
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 7,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 7
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 5,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 5
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": null,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": null
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 35,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 35
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 7,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 7
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 12,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 82,
+          "lead_84_firstwk_lw": 82,
+          "best_lw": 82
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 12,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 63,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 63
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 68,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 68
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 23,
+          "lead_28_firstwk_lw": 23,
+          "lead_56_lw": 35,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 60,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 60
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 34,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 60,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 60
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 52,
+          "lead_56_firstwk_lw": 52,
+          "lead_84_lw": 72,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 72
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 20,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 54,
+          "lead_56_firstwk_lw": 54,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 40,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 39,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 39
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 24,
+          "lead_28_firstwk_lw": 24,
+          "lead_56_lw": 36,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 65,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 65
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 22,
+          "lead_28_firstwk_lw": 22,
+          "lead_56_lw": 39,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        }
+      ]
+    },
+    "DP_AR": {
+      "combined_detected": 27,
+      "combined_median_lw": 83.0,
+      "combined_iqr_lw": [
+        67.5,
+        84.0
+      ],
+      "combined_ge_14d": 25,
+      "combined_ge_28d": 24,
+      "combined_ge_56d": 21,
+      "combined_ge_84d": 13,
+      "by_horizon": {
+        "28": {
+          "detected_window": 27,
+          "detected_first_week": 16,
+          "median_lw": 23.0,
+          "iqr_lw": [
+            18.0,
+            28.0
+          ],
+          "ge_14d": 25,
+          "ge_28d": 10,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.15686543355757615,
+          "episode_far": 0.22857142857142856,
+          "episode_fp_total": [
+            8,
+            35
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.8997,
+            "far_20": 0.9498,
+            "far_30": 0.976,
+            "far_40": 0.9836
+          }
+        },
+        "56": {
+          "detected_window": 24,
+          "detected_first_week": 18,
+          "median_lw": 56.0,
+          "iqr_lw": [
+            49.5,
+            56.0
+          ],
+          "ge_14d": 24,
+          "ge_28d": 24,
+          "ge_56d": 15,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.40123737918328883,
+          "episode_far": 0.41304347826086957,
+          "episode_fp_total": [
+            19,
+            46
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.4889,
+            "far_20": 0.6979,
+            "far_30": 0.8245,
+            "far_40": 0.885
+          }
+        },
+        "84": {
+          "detected_window": 21,
+          "detected_first_week": 16,
+          "median_lw": 84.0,
+          "iqr_lw": [
+            83.0,
+            84.0
+          ],
+          "ge_14d": 21,
+          "ge_28d": 21,
+          "ge_56d": 21,
+          "ge_84d": 13,
+          "issue_far_mean_4reg": 0.517028618207129,
+          "episode_far": 0.4090909090909091,
+          "episode_fp_total": [
+            18,
+            44
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.2271,
+            "far_20": 0.3742,
+            "far_30": 0.4714,
+            "far_40": 0.6585
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2840363053924186
+          },
+          "56": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4693920335429769
+          },
+          "84": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.5689686098654708
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.13637913399249915
+          },
+          "56": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3603965702036442
+          },
+          "84": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4973964229114784
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 26,
+            "n_ep": 27,
+            "pooled_issue_far": 0.07542579075425791
+          },
+          "56": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.25716258198136005
+          },
+          "84": {
+            "detected": 20,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4272937103289094
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 23,
+            "n_ep": 27,
+            "pooled_issue_far": 0.04787493893502687
+          },
+          "56": {
+            "detected": 17,
+            "n_ep": 27,
+            "pooled_issue_far": 0.18465655664585193
+          },
+          "84": {
+            "detected": 16,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3825075075075075
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 20,
+            "n_ep": 27,
+            "pooled_issue_far": 0.02672209026128266
+          },
+          "56": {
+            "detected": 14,
+            "n_ep": 27,
+            "pooled_issue_far": 0.13168724279835392
+          },
+          "84": {
+            "detected": 14,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3331739961759082
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 43,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 63,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 63
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 21,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 72,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 72
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 52,
+          "lead_56_firstwk_lw": 52,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 53,
+          "lead_56_firstwk_lw": 53,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 23,
+          "lead_28_firstwk_lw": 23,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 23,
+          "lead_28_firstwk_lw": 23,
+          "lead_56_lw": 48,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 74,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 74
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 3,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 3
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 23,
+          "lead_28_firstwk_lw": 23,
+          "lead_56_lw": 47,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 47
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 21,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 21
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 42,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 74,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 74
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 50,
+          "lead_56_firstwk_lw": 50,
+          "lead_84_lw": 77,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 77
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 32,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 32
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 20,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 33,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 33
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        }
+      ]
+    },
+    "LIM": {
+      "combined_detected": 27,
+      "combined_median_lw": 84.0,
+      "combined_iqr_lw": [
+        71.0,
+        84.0
+      ],
+      "combined_ge_14d": 26,
+      "combined_ge_28d": 25,
+      "combined_ge_56d": 24,
+      "combined_ge_84d": 16,
+      "by_horizon": {
+        "28": {
+          "detected_window": 27,
+          "detected_first_week": 22,
+          "median_lw": 27.0,
+          "iqr_lw": [
+            22.0,
+            28.0
+          ],
+          "ge_14d": 26,
+          "ge_28d": 10,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.18222675408298408,
+          "episode_far": 0.2894736842105263,
+          "episode_fp_total": [
+            11,
+            38
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.8764,
+            "far_20": 0.9578,
+            "far_30": 0.9796,
+            "far_40": 0.9866
+          }
+        },
+        "56": {
+          "detected_window": 25,
+          "detected_first_week": 19,
+          "median_lw": 56.0,
+          "iqr_lw": [
+            50.0,
+            56.0
+          ],
+          "ge_14d": 25,
+          "ge_28d": 25,
+          "ge_56d": 15,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.4256560840283409,
+          "episode_far": 0.4375,
+          "episode_fp_total": [
+            21,
+            48
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.4594,
+            "far_20": 0.6891,
+            "far_30": 0.8322,
+            "far_40": 0.8861
+          }
+        },
+        "84": {
+          "detected_window": 24,
+          "detected_first_week": 19,
+          "median_lw": 84.0,
+          "iqr_lw": [
+            79.0,
+            84.0
+          ],
+          "ge_14d": 24,
+          "ge_28d": 24,
+          "ge_56d": 24,
+          "ge_84d": 16,
+          "issue_far_mean_4reg": 0.5387856138166806,
+          "episode_far": 0.3953488372093023,
+          "episode_fp_total": [
+            17,
+            43
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.2014,
+            "far_20": 0.3756,
+            "far_30": 0.4868,
+            "far_40": 0.6236
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.29004214963119074
+          },
+          "56": {
+            "detected": 25,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4974499803844645
+          },
+          "84": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.5905851151997348
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.15916503587736464
+          },
+          "56": {
+            "detected": 25,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3886792452830189
+          },
+          "84": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.5307423401192679
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.08918185343156262
+          },
+          "56": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2849002849002849
+          },
+          "84": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4706032719836401
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.052088221492257156
+          },
+          "56": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2123719464144996
+          },
+          "84": {
+            "detected": 19,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4206677265500795
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.03407821229050279
+          },
+          "56": {
+            "detected": 18,
+            "n_ep": 27,
+            "pooled_issue_far": 0.16731517509727625
+          },
+          "84": {
+            "detected": 19,
+            "n_ep": 27,
+            "pooled_issue_far": 0.36060970718010427
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 16,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 40,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 66,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 66
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 55,
+          "lead_56_firstwk_lw": 55,
+          "lead_84_lw": 79,
+          "lead_84_firstwk_lw": 79,
+          "best_lw": 79
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 50,
+          "lead_56_firstwk_lw": 50,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 53,
+          "lead_56_firstwk_lw": 53,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 22,
+          "lead_28_firstwk_lw": 22,
+          "lead_56_lw": 49,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 79,
+          "lead_84_firstwk_lw": 79,
+          "best_lw": 79
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 10,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 10
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 16,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 16
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 22,
+          "lead_28_firstwk_lw": 22,
+          "lead_56_lw": 48,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 48
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 22,
+          "lead_28_firstwk_lw": 22,
+          "lead_56_lw": 34,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 64,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 64
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 55,
+          "lead_56_firstwk_lw": 55,
+          "lead_84_lw": 75,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 75
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 23,
+          "lead_28_firstwk_lw": 23,
+          "lead_56_lw": 41,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 57,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 57
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 22,
+          "lead_28_firstwk_lw": 22,
+          "lead_56_lw": 40,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 67,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 67
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        }
+      ]
+    },
+    "analog_ens": {
+      "combined_detected": 27,
+      "combined_median_lw": 83.0,
+      "combined_iqr_lw": [
+        69.0,
+        84.0
+      ],
+      "combined_ge_14d": 25,
+      "combined_ge_28d": 25,
+      "combined_ge_56d": 23,
+      "combined_ge_84d": 12,
+      "by_horizon": {
+        "28": {
+          "detected_window": 27,
+          "detected_first_week": 12,
+          "median_lw": 20.0,
+          "iqr_lw": [
+            16.0,
+            28.0
+          ],
+          "ge_14d": 22,
+          "ge_28d": 10,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.13343234750644545,
+          "episode_far": 0.125,
+          "episode_fp_total": [
+            4,
+            32
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.8917,
+            "far_20": 0.9469,
+            "far_30": 0.9709,
+            "far_40": 0.9873
+          }
+        },
+        "56": {
+          "detected_window": 24,
+          "detected_first_week": 14,
+          "median_lw": 56.0,
+          "iqr_lw": [
+            41.0,
+            56.0
+          ],
+          "ge_14d": 24,
+          "ge_28d": 24,
+          "ge_56d": 13,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.39598533595143104,
+          "episode_far": 0.38636363636363635,
+          "episode_fp_total": [
+            17,
+            44
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.5664,
+            "far_20": 0.7292,
+            "far_30": 0.8063,
+            "far_40": 0.8751
+          }
+        },
+        "84": {
+          "detected_window": 23,
+          "detected_first_week": 14,
+          "median_lw": 84.0,
+          "iqr_lw": [
+            72.0,
+            84.0
+          ],
+          "ge_14d": 23,
+          "ge_28d": 23,
+          "ge_56d": 23,
+          "ge_84d": 12,
+          "issue_far_mean_4reg": 0.5116180555426196,
+          "episode_far": 0.4222222222222222,
+          "episode_fp_total": [
+            19,
+            45
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.2784,
+            "far_20": 0.4457,
+            "far_30": 0.5337,
+            "far_40": 0.6709
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.26784238082116285
+          },
+          "56": {
+            "detected": 25,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4464363795365107
+          },
+          "84": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.5437204910292729
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.12258517737969793
+          },
+          "56": {
+            "detected": 24,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3389097202192097
+          },
+          "84": {
+            "detected": 23,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4646590343454455
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 26,
+            "n_ep": 27,
+            "pooled_issue_far": 0.053668763102725364
+          },
+          "56": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.21543162719633308
+          },
+          "84": {
+            "detected": 19,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3966832504145937
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 22,
+            "n_ep": 27,
+            "pooled_issue_far": 0.027277406073082863
+          },
+          "56": {
+            "detected": 15,
+            "n_ep": 27,
+            "pooled_issue_far": 0.12683173319858515
+          },
+          "84": {
+            "detected": 16,
+            "n_ep": 27,
+            "pooled_issue_far": 0.31215722120658135
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 18,
+            "n_ep": 27,
+            "pooled_issue_far": 0.013810420590081607
+          },
+          "56": {
+            "detected": 13,
+            "n_ep": 27,
+            "pooled_issue_far": 0.08412397216951296
+          },
+          "84": {
+            "detected": 12,
+            "n_ep": 27,
+            "pooled_issue_far": 0.21645021645021645
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 29,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 71,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 71
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 11,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 30,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 68,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 68
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 50,
+          "lead_56_firstwk_lw": 50,
+          "lead_84_lw": 65,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 65
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 35,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 20,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 34,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 70,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 70
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 7,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 7
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 3,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 3
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": 9,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 44,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 19,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 70,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 70
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 47,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 47
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 14,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 73,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 73
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 43,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 74,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 74
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 49,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 74,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 74
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 35,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 35
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 21,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 33,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 67,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 67
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        }
+      ]
+    },
+    "emos_schaake": {
+      "combined_detected": 27,
+      "combined_median_lw": 66.0,
+      "combined_iqr_lw": [
+        15.0,
+        84.0
+      ],
+      "combined_ge_14d": 24,
+      "combined_ge_28d": 19,
+      "combined_ge_56d": 16,
+      "combined_ge_84d": 9,
+      "by_horizon": {
+        "28": {
+          "detected_window": 27,
+          "detected_first_week": 13,
+          "median_lw": 18.0,
+          "iqr_lw": [
+            14.5,
+            27.5
+          ],
+          "ge_14d": 23,
+          "ge_28d": 7,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.11389866051416916,
+          "episode_far": 0.0967741935483871,
+          "episode_fp_total": [
+            3,
+            31
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.8913,
+            "far_20": 0.9415,
+            "far_30": 0.9727,
+            "far_40": 0.9847
+          }
+        },
+        "56": {
+          "detected_window": 18,
+          "detected_first_week": 11,
+          "median_lw": 55.0,
+          "iqr_lw": [
+            41.25,
+            56.0
+          ],
+          "ge_14d": 18,
+          "ge_28d": 18,
+          "ge_56d": 8,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.28623844951040267,
+          "episode_far": 0.3333333333333333,
+          "episode_fp_total": [
+            13,
+            39
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.6189,
+            "far_20": 0.7736,
+            "far_30": 0.8282,
+            "far_40": 0.8799
+          }
+        },
+        "84": {
+          "detected_window": 16,
+          "detected_first_week": 9,
+          "median_lw": 84.0,
+          "iqr_lw": [
+            71.25,
+            84.0
+          ],
+          "ge_14d": 16,
+          "ge_28d": 16,
+          "ge_56d": 16,
+          "ge_84d": 9,
+          "issue_far_mean_4reg": 0.4588098367782272,
+          "episode_far": 0.3684210526315789,
+          "episode_fp_total": [
+            14,
+            38
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.1665,
+            "far_20": 0.4252,
+            "far_30": 0.5499,
+            "far_40": 0.6977
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.22899649941656944
+          },
+          "56": {
+            "detected": 25,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3782869044519656
+          },
+          "84": {
+            "detected": 20,
+            "n_ep": 27,
+            "pooled_issue_far": 0.449987274115551
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.10810810810810811
+          },
+          "56": {
+            "detected": 18,
+            "n_ep": 27,
+            "pooled_issue_far": 0.22508038585209003
+          },
+          "84": {
+            "detected": 16,
+            "n_ep": 27,
+            "pooled_issue_far": 0.35325264750378216
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 25,
+            "n_ep": 27,
+            "pooled_issue_far": 0.047968885047536734
+          },
+          "56": {
+            "detected": 15,
+            "n_ep": 27,
+            "pooled_issue_far": 0.12118320610687022
+          },
+          "84": {
+            "detected": 12,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2470455824423185
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.018656716417910446
+          },
+          "56": {
+            "detected": 11,
+            "n_ep": 27,
+            "pooled_issue_far": 0.07219759341355288
+          },
+          "84": {
+            "detected": 10,
+            "n_ep": 27,
+            "pooled_issue_far": 0.1731669266770671
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 17,
+            "n_ep": 27,
+            "pooled_issue_far": 0.013401403956604978
+          },
+          "56": {
+            "detected": 9,
+            "n_ep": 27,
+            "pooled_issue_far": 0.051118210862619806
+          },
+          "84": {
+            "detected": 7,
+            "n_ep": 27,
+            "pooled_issue_far": 0.12234042553191489
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 15
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 13
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 34,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 34
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 30,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 30
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 14,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 52,
+          "lead_56_firstwk_lw": 52,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 14,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 14
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 3,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 3
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": 14,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 14
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 41,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 65,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 65
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 22,
+          "lead_28_firstwk_lw": 22,
+          "lead_56_lw": 47,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 47
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 10,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 69,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 69
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 32,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 65,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 65
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 39,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 72,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 72
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 42,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 66,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 66
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 55,
+          "lead_56_firstwk_lw": 55,
+          "lead_84_lw": 72,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 72
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 55,
+          "lead_56_firstwk_lw": 55,
+          "lead_84_lw": 76,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 76
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 24,
+          "lead_28_firstwk_lw": 24,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 15
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 15
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        }
+      ]
+    },
+    "deepar_crps": {
+      "combined_detected": 26,
+      "combined_median_lw": 7.5,
+      "combined_iqr_lw": [
+        4.0,
+        45.25
+      ],
+      "combined_ge_14d": 7,
+      "combined_ge_28d": 7,
+      "combined_ge_56d": 7,
+      "combined_ge_84d": 0,
+      "by_horizon": {
+        "28": {
+          "detected_window": 26,
+          "detected_first_week": 3,
+          "median_lw": 7.5,
+          "iqr_lw": [
+            4.0,
+            12.75
+          ],
+          "ge_14d": 6,
+          "ge_28d": 1,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.007172991853718168,
+          "episode_far": 0.0,
+          "episode_fp_total": [
+            0,
+            27
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.8324,
+            "far_20": 0.8859,
+            "far_30": 0.9193,
+            "far_40": 0.9371
+          }
+        },
+        "56": {
+          "detected_window": 7,
+          "detected_first_week": 1,
+          "median_lw": 44.0,
+          "iqr_lw": [
+            35.5,
+            46.5
+          ],
+          "ge_14d": 7,
+          "ge_28d": 7,
+          "ge_56d": 1,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.026591825842903656,
+          "episode_far": 0.03571428571428571,
+          "episode_fp_total": [
+            1,
+            28
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.6112,
+            "far_20": 0.6888,
+            "far_30": 0.7441,
+            "far_40": 0.7903
+          }
+        },
+        "84": {
+          "detected_window": 7,
+          "detected_first_week": 0,
+          "median_lw": 65.0,
+          "iqr_lw": [
+            61.0,
+            67.0
+          ],
+          "ge_14d": 7,
+          "ge_28d": 7,
+          "ge_56d": 7,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.1040749633186608,
+          "episode_far": 0.125,
+          "episode_fp_total": [
+            2,
+            16
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.1625,
+            "far_20": 0.2982,
+            "far_30": 0.3731,
+            "far_40": 0.4758
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.1219147344801795
+          },
+          "56": {
+            "detected": 10,
+            "n_ep": 27,
+            "pooled_issue_far": 0.15042573320719016
+          },
+          "84": {
+            "detected": 11,
+            "n_ep": 27,
+            "pooled_issue_far": 0.24036095159967186
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 26,
+            "n_ep": 27,
+            "pooled_issue_far": 0.008310249307479225
+          },
+          "56": {
+            "detected": 7,
+            "n_ep": 27,
+            "pooled_issue_far": 0.02929427430093209
+          },
+          "84": {
+            "detected": 7,
+            "n_ep": 27,
+            "pooled_issue_far": 0.10942760942760943
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 15,
+            "n_ep": 27,
+            "pooled_issue_far": 0.002191780821917808
+          },
+          "56": {
+            "detected": 5,
+            "n_ep": 27,
+            "pooled_issue_far": 0.01669449081803005
+          },
+          "84": {
+            "detected": 1,
+            "n_ep": 27,
+            "pooled_issue_far": 0.08695652173913043
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 13,
+            "n_ep": 27,
+            "pooled_issue_far": 0.00133422281521014
+          },
+          "56": {
+            "detected": 2,
+            "n_ep": 27,
+            "pooled_issue_far": 0.006273525721455458
+          },
+          "84": {
+            "detected": 0,
+            "n_ep": 27,
+            "pooled_issue_far": 0.02702702702702703
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 10,
+            "n_ep": 27,
+            "pooled_issue_far": 0.0
+          },
+          "56": {
+            "detected": 1,
+            "n_ep": 27,
+            "pooled_issue_far": 0.0
+          },
+          "84": {
+            "detected": 0,
+            "n_ep": 27,
+            "pooled_issue_far": 0.0
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 4,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 4
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 7,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 7
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 12,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 12
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 4,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 4
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 5,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 5
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 4,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 4
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 2,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 2
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 2,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 2
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": null,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": null
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 9,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 9
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 2,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 2
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 4,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 4
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 46,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 66,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 66
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 68,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 68
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 13
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 10,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 10
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 47,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 75,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 75
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 11,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 33,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 56,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 56
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 44,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 65,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 65
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 38,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 64,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 64
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 10,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 10
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 30,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 58,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 58
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 3,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 3
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 8,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 8
+        }
+      ]
+    },
+    "point_control": {
+      "combined_detected": 26,
+      "combined_median_lw": 35.5,
+      "combined_iqr_lw": [
+        15.5,
+        76.75
+      ],
+      "combined_ge_14d": 20,
+      "combined_ge_28d": 17,
+      "combined_ge_56d": 11,
+      "combined_ge_84d": 5,
+      "by_horizon": {
+        "28": {
+          "detected_window": 26,
+          "detected_first_week": 12,
+          "median_lw": 21.0,
+          "iqr_lw": [
+            15.0,
+            27.0
+          ],
+          "ge_14d": 20,
+          "ge_28d": 6,
+          "ge_56d": 0,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.08068196032199787,
+          "episode_far": 0.16129032258064516,
+          "episode_fp_total": [
+            5,
+            31
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.8804,
+            "far_20": 0.9171,
+            "far_30": 0.9447,
+            "far_40": 0.9611
+          }
+        },
+        "56": {
+          "detected_window": 14,
+          "detected_first_week": 6,
+          "median_lw": 45.0,
+          "iqr_lw": [
+            33.75,
+            56.0
+          ],
+          "ge_14d": 14,
+          "ge_28d": 14,
+          "ge_56d": 5,
+          "ge_84d": 0,
+          "issue_far_mean_4reg": 0.2417623359973536,
+          "episode_far": 0.21212121212121213,
+          "episode_fp_total": [
+            7,
+            33
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.2312,
+            "far_20": 0.6647,
+            "far_30": 0.747,
+            "far_40": 0.8293
+          }
+        },
+        "84": {
+          "detected_window": 11,
+          "detected_first_week": 7,
+          "median_lw": 83.0,
+          "iqr_lw": [
+            71.0,
+            84.0
+          ],
+          "ge_14d": 11,
+          "ge_28d": 11,
+          "ge_56d": 11,
+          "ge_84d": 5,
+          "issue_far_mean_4reg": 0.41967780348882266,
+          "episode_far": 0.4411764705882353,
+          "episode_fp_total": [
+            15,
+            34
+          ],
+          "fixed_far_issue_pod": {
+            "far_10": 0.1152,
+            "far_20": 0.1834,
+            "far_30": 0.4021,
+            "far_40": 0.489
+          }
+        }
+      },
+      "threshold_sweep": {
+        "0.1": {
+          "28": {
+            "detected": 27,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2004419191919192
+          },
+          "56": {
+            "detected": 18,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2924137931034483
+          },
+          "84": {
+            "detected": 17,
+            "n_ep": 27,
+            "pooled_issue_far": 0.4292302234835048
+          }
+        },
+        "0.15": {
+          "28": {
+            "detected": 26,
+            "n_ep": 27,
+            "pooled_issue_far": 0.07496136012364761
+          },
+          "56": {
+            "detected": 14,
+            "n_ep": 27,
+            "pooled_issue_far": 0.18321995464852608
+          },
+          "84": {
+            "detected": 11,
+            "n_ep": 27,
+            "pooled_issue_far": 0.3510036026762738
+          }
+        },
+        "0.2": {
+          "28": {
+            "detected": 25,
+            "n_ep": 27,
+            "pooled_issue_far": 0.05018248175182482
+          },
+          "56": {
+            "detected": 11,
+            "n_ep": 27,
+            "pooled_issue_far": 0.135706340378198
+          },
+          "84": {
+            "detected": 9,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2969657843770174
+          }
+        },
+        "0.25": {
+          "28": {
+            "detected": 21,
+            "n_ep": 27,
+            "pooled_issue_far": 0.040748898678414094
+          },
+          "56": {
+            "detected": 8,
+            "n_ep": 27,
+            "pooled_issue_far": 0.13378839590443686
+          },
+          "84": {
+            "detected": 7,
+            "n_ep": 27,
+            "pooled_issue_far": 0.2758887171561051
+          }
+        },
+        "0.3": {
+          "28": {
+            "detected": 19,
+            "n_ep": 27,
+            "pooled_issue_far": 0.03833658219623132
+          },
+          "56": {
+            "detected": 6,
+            "n_ep": 27,
+            "pooled_issue_far": 0.14020950846091862
+          },
+          "84": {
+            "detected": 6,
+            "n_ep": 27,
+            "pooled_issue_far": 0.26117440841367223
+          }
+        }
+      },
+      "episodes": [
+        {
+          "region": "SCS",
+          "ep_id": "SCS_1",
+          "onset": "2016-05-26",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 43,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 43
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_2",
+          "onset": "2017-06-25",
+          "lead_28_lw": 9,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 9
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_3",
+          "onset": "2019-07-05",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 50,
+          "lead_56_firstwk_lw": 50,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_4",
+          "onset": "2020-06-11",
+          "lead_28_lw": 17,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 17
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_5",
+          "onset": "2022-08-06",
+          "lead_28_lw": 13,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 13
+        },
+        {
+          "region": "SCS",
+          "ep_id": "SCS_6",
+          "onset": "2024-05-19",
+          "lead_28_lw": 21,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 83,
+          "lead_84_firstwk_lw": 83,
+          "best_lw": 83
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_1",
+          "onset": "2016-01-17",
+          "lead_28_lw": 6,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 6
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_2",
+          "onset": "2019-12-27",
+          "lead_28_lw": 2,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 2
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_3",
+          "onset": "2024-05-31",
+          "lead_28_lw": null,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": null
+        },
+        {
+          "region": "CT",
+          "ep_id": "CT_4",
+          "onset": "2024-11-30",
+          "lead_28_lw": 20,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": 46,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 68,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 68
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_1",
+          "onset": "2016-02-21",
+          "lead_28_lw": 4,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 4
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_2",
+          "onset": "2017-01-26",
+          "lead_28_lw": 21,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 78,
+          "lead_84_firstwk_lw": 78,
+          "best_lw": 78
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_3",
+          "onset": "2020-02-12",
+          "lead_28_lw": 5,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 5
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_4",
+          "onset": "2021-01-06",
+          "lead_28_lw": 18,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 69,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 69
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_5",
+          "onset": "2022-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_6",
+          "onset": "2023-02-03",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_7",
+          "onset": "2024-01-31",
+          "lead_28_lw": 15,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 15
+        },
+        {
+          "region": "GBR",
+          "ep_id": "GBR_8",
+          "onset": "2025-01-10",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 39,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 39
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_1",
+          "onset": "2016-09-22",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_2",
+          "onset": "2017-09-09",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 44,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": 57,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 57
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_3",
+          "onset": "2019-09-23",
+          "lead_28_lw": 25,
+          "lead_28_firstwk_lw": 25,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 84,
+          "lead_84_firstwk_lw": 84,
+          "best_lw": 84
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_4",
+          "onset": "2020-09-11",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 56,
+          "lead_56_firstwk_lw": 56,
+          "lead_84_lw": 73,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 73
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_5",
+          "onset": "2021-09-27",
+          "lead_28_lw": 20,
+          "lead_28_firstwk_lw": null,
+          "lead_56_lw": null,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 20
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_6",
+          "onset": "2022-09-23",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 31,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 31
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_7",
+          "onset": "2023-07-13",
+          "lead_28_lw": 28,
+          "lead_28_firstwk_lw": 28,
+          "lead_56_lw": 32,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 32
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_8",
+          "onset": "2024-06-13",
+          "lead_28_lw": 27,
+          "lead_28_firstwk_lw": 27,
+          "lead_56_lw": 31,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 31
+        },
+        {
+          "region": "CAR",
+          "ep_id": "CAR_9",
+          "onset": "2025-08-28",
+          "lead_28_lw": 26,
+          "lead_28_firstwk_lw": 26,
+          "lead_56_lw": 29,
+          "lead_56_firstwk_lw": null,
+          "lead_84_lw": null,
+          "lead_84_firstwk_lw": null,
+          "best_lw": 29
+        }
+      ]
+    }
+  },
+  "combined_far_summary": {
+    "variance_norm": {
+      "combined_issue_far_pct": 21.439970393436365,
+      "combined_ep_fp": 11,
+      "combined_ep_total": 38,
+      "combined_ep_far_pct": 28.947368421052634
+    },
+    "basin_eof10": {
+      "combined_issue_far_pct": 20.564937349662635,
+      "combined_ep_fp": 14,
+      "combined_ep_total": 40,
+      "combined_ep_far_pct": 35.0
+    },
+    "emos_schaake": {
+      "combined_issue_far_pct": 26.53260515678505,
+      "combined_ep_fp": 16,
+      "combined_ep_total": 43,
+      "combined_ep_far_pct": 37.2093023255814
+    },
+    "analog_ens": {
+      "combined_issue_far_pct": 36.158922112003644,
+      "combined_ep_fp": 19,
+      "combined_ep_total": 46,
+      "combined_ep_far_pct": 41.30434782608695
+    },
+    "DP_AR": {
+      "combined_issue_far_pct": 37.10123857313587,
+      "combined_ep_fp": 18,
+      "combined_ep_total": 45,
+      "combined_ep_far_pct": 40.0
+    },
+    "LIM": {
+      "combined_issue_far_pct": 39.26153297072896,
+      "combined_ep_fp": 17,
+      "combined_ep_total": 44,
+      "combined_ep_far_pct": 38.63636363636363
+    },
+    "deepar_crps": {
+      "combined_issue_far_pct": 1.8563301452645713,
+      "combined_ep_fp": 2,
+      "combined_ep_total": 28,
+      "combined_ep_far_pct": 7.142857142857142
+    },
+    "point_control": {
+      "combined_issue_far_pct": 20.233507235269744,
+      "combined_ep_fp": 14,
+      "combined_ep_total": 40,
+      "combined_ep_far_pct": 35.0
+    }
+  }
+}

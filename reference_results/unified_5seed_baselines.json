@@ -1,0 +1,3380 @@
+{
+  "summary": {
+    "coral_smd": {
+      "mean4": {
+        "sst_rmse_ocean": 0.6170620767477126,
+        "sst_rmse_reef": 0.5851418357187659,
+        "by_lead": {
+          "28": {
+            "crps_npz": 0.1881478987634182,
+            "crps_json": 0.18791450288676043,
+            "bs4_x100": 1.8232558624558894,
+            "bs8_x100": 0.7361016261256004,
+            "exp_rmse": 0.6864226881358804,
+            "ssr": 1.0282542764797287,
+            "area_crps": 0.015369636006653309,
+            "twcrps4": 0.07515004929155111
+          },
+          "56": {
+            "crps_npz": 0.3797319605946541,
+            "crps_json": 0.379674316684921,
+            "bs4_x100": 3.929315039043173,
+            "bs8_x100": 1.5822888637454116,
+            "exp_rmse": 1.2422436193889812,
+            "ssr": 1.0066796488537284,
+            "area_crps": 0.03412002930417657,
+            "twcrps4": 0.1621460383757949
+          },
+          "84": {
+            "crps_npz": 0.5719046965241432,
+            "crps_json": 0.5725463883621535,
+            "bs4_x100": 5.869754789935859,
+            "bs8_x100": 2.2763145667930225,
+            "exp_rmse": 1.7252511562537536,
+            "ssr": 1.0205425286242742,
+            "area_crps": 0.051931409165263176,
+            "twcrps4": 0.2346724458038807
+          }
+        },
+        "seed_crps84_mean": 0.5725463883621534,
+        "seed_crps84_sd": 0.003961347631140926
+      },
+      "per_reg": {
+        "SCS": {
+          "sst_rmse_ocean": 0.7047122970089383,
+          "sst_rmse_reef": 0.6693977090838354,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.16689853370189667,
+              "crps_json": 0.1661815495982771,
+              "bs4_x100": 1.5665622082166197,
+              "bs8_x100": 0.5392267740429505,
+              "exp_rmse": 0.6605828096644192,
+              "ssr": 1.0171396965807762,
+              "area_crps": 0.01000862754881382,
+              "twcrps4": 0.057041607797145844
+            },
+            "56": {
+              "crps_npz": 0.3337656557559967,
+              "crps_json": 0.33269374731697365,
+              "bs4_x100": 3.243519491129785,
+              "bs8_x100": 1.2063298027544351,
+              "exp_rmse": 1.1692829333999242,
+              "ssr": 1.0128686670735019,
+              "area_crps": 0.021114064380526543,
+              "twcrps4": 0.12087862193584442
+            },
+            "84": {
+              "crps_npz": 0.5016712546348572,
+              "crps_json": 0.5005579454632658,
+              "bs4_x100": 4.896905491363213,
+              "bs8_x100": 1.685270191409897,
+              "exp_rmse": 1.6139835929343889,
+              "ssr": 1.0171840193147548,
+              "area_crps": 0.034211885184049606,
+              "twcrps4": 0.17312949895858765
+            }
+          }
+        },
+        "CT": {
+          "sst_rmse_ocean": 0.5340227348012169,
+          "sst_rmse_reef": 0.5047901021993211,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.13182571530342102,
+              "crps_json": 0.13301911109801748,
+              "bs4_x100": 1.0150861419836752,
+              "bs8_x100": 0.14377602519502422,
+              "exp_rmse": 0.5169994821245512,
+              "ssr": 1.0853656372435592,
+              "area_crps": 0.008299624547362328,
+              "twcrps4": 0.021293681114912033
+            },
+            "56": {
+              "crps_npz": 0.2578917443752289,
+              "crps_json": 0.2600346140298445,
+              "bs4_x100": 2.107386872759857,
+              "bs8_x100": 0.31265012725520314,
+              "exp_rmse": 0.8837190396995194,
+              "ssr": 1.0420257512035498,
+              "area_crps": 0.01876917853951454,
+              "twcrps4": 0.041446488350629807
+            },
+            "84": {
+              "crps_npz": 0.3865422308444977,
+              "crps_json": 0.3896770672288343,
+              "bs4_x100": 3.02507925213096,
+              "bs8_x100": 0.4046421323905906,
+              "exp_rmse": 1.2010170035236927,
+              "ssr": 1.0571043344757884,
+              "area_crps": 0.02939840406179428,
+              "twcrps4": 0.05541767179965973
+            }
+          }
+        },
+        "GBR": {
+          "sst_rmse_ocean": 0.674398189014072,
+          "sst_rmse_reef": 0.6808096168529016,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.2371479868888855,
+              "crps_json": 0.23747381229123618,
+              "bs4_x100": 2.74983063877725,
+              "bs8_x100": 1.2091244785957862,
+              "exp_rmse": 0.8158368344587175,
+              "ssr": 0.9324478109729606,
+              "area_crps": 0.026530396193265915,
+              "twcrps4": 0.10705208778381348
+            },
+            "56": {
+              "crps_npz": 0.4759937524795532,
+              "crps_json": 0.4774067448475754,
+              "bs4_x100": 6.1883829618804045,
+              "bs8_x100": 2.2162899806661795,
+              "exp_rmse": 1.474015486077415,
+              "ssr": 0.9125470796427668,
+              "area_crps": 0.06097984313964844,
+              "twcrps4": 0.2160518765449524
+            },
+            "84": {
+              "crps_npz": 0.7024836540222168,
+              "crps_json": 0.7052664676889735,
+              "bs4_x100": 8.924438729296066,
+              "bs8_x100": 3.1210656817074653,
+              "exp_rmse": 2.0263501201545715,
+              "ssr": 0.9553076871219911,
+              "area_crps": 0.08481142669916153,
+              "twcrps4": 0.30447474122047424
+            }
+          }
+        },
+        "CAR": {
+          "sst_rmse_ocean": 0.5551150861666236,
+          "sst_rmse_reef": 0.48556991473900535,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.2167193591594696,
+              "crps_json": 0.21498353855951086,
+              "bs4_x100": 1.9615444608460124,
+              "bs8_x100": 1.052279226668641,
+              "exp_rmse": 0.7522716262958336,
+              "ssr": 1.0780639611216192,
+              "area_crps": 0.016639895737171173,
+              "twcrps4": 0.1152128204703331
+            },
+            "56": {
+              "crps_npz": 0.4512766897678375,
+              "crps_json": 0.4485621605452904,
+              "bs4_x100": 4.177970830402646,
+              "bs8_x100": 2.593885544305828,
+              "exp_rmse": 1.4419570183790653,
+              "ssr": 1.0592770974950956,
+              "area_crps": 0.035617031157016754,
+              "twcrps4": 0.27020716667175293
+            },
+            "84": {
+              "crps_npz": 0.6969216465950012,
+              "crps_json": 0.6946840730675403,
+              "bs4_x100": 6.632595686953197,
+              "bs8_x100": 3.8942802616641368,
+              "exp_rmse": 2.0596539084023613,
+              "ssr": 1.0525740735845623,
+              "area_crps": 0.05930392071604729,
+              "twcrps4": 0.40566787123680115
+            }
+          }
+        }
+      }
+    },
+    "b1_tmdm_5seed": {
+      "mean4": {
+        "sst_rmse_ocean": 0.7868626427464924,
+        "sst_rmse_reef": 0.7472157029482513,
+        "by_lead": {
+          "28": {
+            "crps_npz": 0.233300369232893,
+            "crps_json": 0.23367560713915284,
+            "bs4_x100": 2.163957427011034,
+            "bs8_x100": 0.8651819861169561,
+            "exp_rmse": 0.8313844999022737,
+            "ssr": 1.4064464105022105,
+            "area_crps": 0.02594438986852765,
+            "twcrps4": null
+          },
+          "56": {
+            "crps_npz": 0.4700988531112671,
+            "crps_json": 0.4704697268073923,
+            "bs4_x100": 4.678044272878238,
+            "bs8_x100": 1.9830298490836797,
+            "exp_rmse": 1.5311025405834275,
+            "ssr": 1.325947940670044,
+            "area_crps": 0.058513582684099674,
+            "twcrps4": null
+          },
+          "84": {
+            "crps_npz": 0.7143890708684921,
+            "crps_json": 0.7148042301721212,
+            "bs4_x100": 7.135623174654972,
+            "bs8_x100": 3.0511784640790465,
+            "exp_rmse": 2.1707420089063887,
+            "ssr": 1.2371479487883197,
+            "area_crps": 0.08968386240303516,
+            "twcrps4": null
+          }
+        },
+        "seed_crps84_mean": 0.7148042301721212,
+        "seed_crps84_sd": 0.03125551867787664
+      },
+      "per_reg": {
+        "SCS": {
+          "sst_rmse_ocean": 0.8822909931083214,
+          "sst_rmse_reef": 0.8313764663046829,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.2091282606124878,
+              "crps_json": 0.20959929985517234,
+              "bs4_x100": 1.9123342670401493,
+              "bs8_x100": 0.6206341911764707,
+              "exp_rmse": 0.7835019073878201,
+              "ssr": 1.1368664501271908,
+              "area_crps": 0.019661488011479378,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.4333939552307129,
+              "crps_json": 0.43396734400338693,
+              "bs4_x100": 4.208472805788982,
+              "bs8_x100": 1.4097745973389355,
+              "exp_rmse": 1.425874931957561,
+              "ssr": 1.3202254322313762,
+              "area_crps": 0.049272336065769196,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.6676883101463318,
+              "crps_json": 0.6681791354984045,
+              "bs4_x100": 6.706465627917835,
+              "bs8_x100": 2.124428542250233,
+              "exp_rmse": 2.0170443590116225,
+              "ssr": 1.2224827468429187,
+              "area_crps": 0.07994712889194489,
+              "twcrps4": null
+            }
+          }
+        },
+        "CT": {
+          "sst_rmse_ocean": 0.7457301061215509,
+          "sst_rmse_reef": 0.6903665753228968,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.19242258369922638,
+              "crps_json": 0.19290808091326025,
+              "bs4_x100": 1.3759233532122526,
+              "bs8_x100": 0.17258704557091656,
+              "exp_rmse": 0.6912767401108117,
+              "ssr": 1.3972599453310386,
+              "area_crps": 0.020759912207722664,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.371245801448822,
+              "crps_json": 0.37165432337457854,
+              "bs4_x100": 3.044706155311587,
+              "bs8_x100": 0.43383647141652365,
+              "exp_rmse": 1.1884508230577269,
+              "ssr": 1.3273013715233066,
+              "area_crps": 0.05185708403587341,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.5674350261688232,
+              "crps_json": 0.567058053015241,
+              "bs4_x100": 4.737075408120238,
+              "bs8_x100": 0.7356529641426462,
+              "exp_rmse": 1.6775907172023203,
+              "ssr": 1.2610370726865059,
+              "area_crps": 0.08659229427576065,
+              "twcrps4": null
+            }
+          }
+        },
+        "GBR": {
+          "sst_rmse_ocean": 0.7736503847751708,
+          "sst_rmse_reef": 0.7810828525147387,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.2523888051509857,
+              "crps_json": 0.25326828078179753,
+              "bs4_x100": 2.943712607325539,
+              "bs8_x100": 1.3360269379490928,
+              "exp_rmse": 0.910505729507212,
+              "ssr": 1.620315161588921,
+              "area_crps": 0.03695342689752579,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.4973471760749817,
+              "crps_json": 0.49837296938655556,
+              "bs4_x100": 6.254355342680551,
+              "bs8_x100": 2.749159854159055,
+              "exp_rmse": 1.677139620712507,
+              "ssr": 1.435562329003535,
+              "area_crps": 0.07489362359046936,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.7273426055908203,
+              "crps_json": 0.7300067605002556,
+              "bs4_x100": 8.764510355772744,
+              "bs8_x100": 3.9671772241505296,
+              "exp_rmse": 2.3298752054085363,
+              "ssr": 1.304403398947056,
+              "area_crps": 0.1002170741558075,
+              "twcrps4": null
+            }
+          }
+        },
+        "CAR": {
+          "sst_rmse_ocean": 0.7457790869809265,
+          "sst_rmse_reef": 0.6860369176506873,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.27926182746887207,
+              "crps_json": 0.2789267670063812,
+              "bs4_x100": 2.4238594804661955,
+              "bs8_x100": 1.3314797697713445,
+              "exp_rmse": 0.9402536226032512,
+              "ssr": 1.471344084961692,
+              "area_crps": 0.026402732357382774,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.5784084796905518,
+              "crps_json": 0.5778842704650481,
+              "bs4_x100": 5.204642787731833,
+              "bs8_x100": 3.3393484734202046,
+              "exp_rmse": 1.8329447866059154,
+              "ssr": 1.2207026299219585,
+              "area_crps": 0.05803128704428673,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.8950903415679932,
+              "crps_json": 0.8939729716745839,
+              "bs4_x100": 8.334441306809067,
+              "bs8_x100": 5.377455125772776,
+              "exp_rmse": 2.658457754003075,
+              "ssr": 1.1606685766767977,
+              "area_crps": 0.09197895228862762,
+              "twcrps4": null
+            }
+          }
+        }
+      }
+    },
+    "b1_tmdm_3seed": {
+      "mean4": {
+        "sst_rmse_ocean": 0.7895284601651218,
+        "sst_rmse_reef": 0.748855685638697,
+        "by_lead": {
+          "28": {
+            "crps_npz": 0.2364729531109333,
+            "crps_json": 0.23697235285404045,
+            "bs4_x100": 2.2026750734377636,
+            "bs8_x100": 0.8821656580808437,
+            "exp_rmse": 0.8458358244097399,
+            "ssr": 1.4520211471147828,
+            "area_crps": 0.02711543021723628,
+            "twcrps4": null
+          },
+          "56": {
+            "crps_npz": 0.47176679223775864,
+            "crps_json": 0.47234079864588396,
+            "bs4_x100": 4.696921072488695,
+            "bs8_x100": 2.0310378039729993,
+            "exp_rmse": 1.5411832974922741,
+            "ssr": 1.353290834621829,
+            "area_crps": 0.05805514566600323,
+            "twcrps4": null
+          },
+          "84": {
+            "crps_npz": 0.7208040654659271,
+            "crps_json": 0.7214756572950696,
+            "bs4_x100": 7.195042886709507,
+            "bs8_x100": 3.089434287420926,
+            "exp_rmse": 2.1874066608214,
+            "ssr": 1.2225761131581914,
+            "area_crps": 0.08989780023694038,
+            "twcrps4": null
+          }
+        },
+        "seed_crps84_mean": 0.7214756572950697,
+        "seed_crps84_sd": 0.04012873716495305
+      },
+      "per_reg": {
+        "SCS": {
+          "sst_rmse_ocean": 0.9079763812124272,
+          "sst_rmse_reef": 0.8517875261668211,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.21864791214466095,
+              "crps_json": 0.21915516141560157,
+              "bs4_x100": 2.000602289526922,
+              "bs8_x100": 0.6302263266417677,
+              "exp_rmse": 0.8112789847931499,
+              "ssr": 1.1001564799548964,
+              "area_crps": 0.022691404446959496,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.4349985122680664,
+              "crps_json": 0.43572960171252895,
+              "bs4_x100": 4.210664925692499,
+              "bs8_x100": 1.4297453703703702,
+              "exp_rmse": 1.4312787722659712,
+              "ssr": 1.3556195177356505,
+              "area_crps": 0.048416923731565475,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.667715311050415,
+              "crps_json": 0.6683418608723017,
+              "bs4_x100": 6.688644277155306,
+              "bs8_x100": 2.13985031512605,
+              "exp_rmse": 2.017387030185232,
+              "ssr": 1.134392005173427,
+              "area_crps": 0.0776318833231926,
+              "twcrps4": null
+            }
+          }
+        },
+        "CT": {
+          "sst_rmse_ocean": 0.7342196913298774,
+          "sst_rmse_reef": 0.6804647726652912,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.18671256303787231,
+              "crps_json": 0.18730905960977684,
+              "bs4_x100": 1.3390029510908306,
+              "bs8_x100": 0.17164784820738332,
+              "exp_rmse": 0.6806990614455438,
+              "ssr": 1.4475360766245264,
+              "area_crps": 0.020039480179548264,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.355961412191391,
+              "crps_json": 0.35658671424933064,
+              "bs4_x100": 2.880265121281487,
+              "bs8_x100": 0.4163952767486923,
+              "exp_rmse": 1.1408377039177615,
+              "ssr": 1.3885825075359062,
+              "area_crps": 0.046655844897031784,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.5725499987602234,
+              "crps_json": 0.5726500129370965,
+              "bs4_x100": 4.7260526634488915,
+              "bs8_x100": 0.6999036173609227,
+              "exp_rmse": 1.666850633144935,
+              "ssr": 1.3031267498224053,
+              "area_crps": 0.08536557853221893,
+              "twcrps4": null
+            }
+          }
+        },
+        "GBR": {
+          "sst_rmse_ocean": 0.7685590487677431,
+          "sst_rmse_reef": 0.7763596135514024,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.25734734535217285,
+              "crps_json": 0.25816416128610004,
+              "bs4_x100": 3.0003339651077825,
+              "bs8_x100": 1.3683800059879023,
+              "exp_rmse": 0.9288547086828319,
+              "ssr": 1.6840981786797817,
+              "area_crps": 0.03827507793903351,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.5093371868133545,
+              "crps_json": 0.5102539378409637,
+              "bs4_x100": 6.366191630637763,
+              "bs8_x100": 2.8489602362684203,
+              "exp_rmse": 1.7268394699399268,
+              "ssr": 1.397573166922437,
+              "area_crps": 0.0765877366065979,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.7389082312583923,
+              "crps_json": 0.7415451064779952,
+              "bs4_x100": 8.84357128267974,
+              "bs8_x100": 4.064065164109122,
+              "exp_rmse": 2.374683769964822,
+              "ssr": 1.2788738288383075,
+              "area_crps": 0.10166347026824951,
+              "twcrps4": null
+            }
+          }
+        },
+        "CAR": {
+          "sst_rmse_ocean": 0.7473587193504393,
+          "sst_rmse_reef": 0.6868108301712734,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.2831839919090271,
+              "crps_json": 0.28326102910468337,
+              "bs4_x100": 2.4707610880255184,
+              "bs8_x100": 1.3584084514863215,
+              "exp_rmse": 0.962510542717434,
+              "ssr": 1.5762938531999267,
+              "area_crps": 0.027455758303403854,
+              "twcrps4": null
+            },
+            "56": {
+              "crps_npz": 0.5867700576782227,
+              "crps_json": 0.5867929407807125,
+              "bs4_x100": 5.330562612343029,
+              "bs8_x100": 3.4290503325045143,
+              "exp_rmse": 1.865777243845437,
+              "ssr": 1.271388146293322,
+              "area_crps": 0.06056007742881775,
+              "twcrps4": null
+            },
+            "84": {
+              "crps_npz": 0.9040427207946777,
+              "crps_json": 0.9033656488928848,
+              "bs4_x100": 8.52190332355409,
+              "bs8_x100": 5.453918053087608,
+              "exp_rmse": 2.690705209990611,
+              "ssr": 1.1739118687986256,
+              "area_crps": 0.0949302688241005,
+              "twcrps4": null
+            }
+          }
+        }
+      }
+    },
+    "b3_twcrps_5seed": {
+      "mean4": {
+        "sst_rmse_ocean": 0.6411911246316133,
+        "sst_rmse_reef": 0.6057266538953311,
+        "by_lead": {
+          "28": {
+            "crps_npz": 0.19230924919247627,
+            "crps_json": 0.19226744171643195,
+            "bs4_x100": 1.8677925172426848,
+            "bs8_x100": 0.7507549092896669,
+            "exp_rmse": 0.6978416116811179,
+            "ssr": 1.0190097879085005,
+            "area_crps": 0.015847257105633616,
+            "twcrps4": 0.07748541794717312
+          },
+          "56": {
+            "crps_npz": 0.3910911828279495,
+            "crps_json": 0.39132015349444016,
+            "bs4_x100": 4.0312200125544795,
+            "bs8_x100": 1.6293858630869362,
+            "exp_rmse": 1.266632124374346,
+            "ssr": 0.9795402446991432,
+            "area_crps": 0.035056579392403364,
+            "twcrps4": 0.16892122570425272
+          },
+          "84": {
+            "crps_npz": 0.589736707508564,
+            "crps_json": 0.5908225702989702,
+            "bs4_x100": 6.02960063105902,
+            "bs8_x100": 2.336521475682634,
+            "exp_rmse": 1.7533759065757502,
+            "ssr": 0.9881218419131179,
+            "area_crps": 0.053380169440060854,
+            "twcrps4": 0.24425195902585983
+          }
+        },
+        "seed_crps84_mean": 0.5908225702989702,
+        "seed_crps84_sd": 0.015624104713260216
+      },
+      "per_reg": {
+        "SCS": {
+          "sst_rmse_ocean": 0.7345635426590633,
+          "sst_rmse_reef": 0.6961914656869752,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.17063792049884796,
+              "crps_json": 0.1698704925473268,
+              "bs4_x100": 1.5906727065826334,
+              "bs8_x100": 0.5467225431839403,
+              "exp_rmse": 0.6679202877784645,
+              "ssr": 1.023503638132696,
+              "area_crps": 0.010133631527423859,
+              "twcrps4": 0.05798601731657982
+            },
+            "56": {
+              "crps_npz": 0.3417026996612549,
+              "crps_json": 0.3412619786306982,
+              "bs4_x100": 3.280291783380019,
+              "bs8_x100": 1.2252957224556489,
+              "exp_rmse": 1.1852705097272664,
+              "ssr": 0.9922453552608704,
+              "area_crps": 0.0211184099316597,
+              "twcrps4": 0.12366306036710739
+            },
+            "84": {
+              "crps_npz": 0.5134881734848022,
+              "crps_json": 0.5128982208315163,
+              "bs4_x100": 4.929552987861811,
+              "bs8_x100": 1.7114584792250236,
+              "exp_rmse": 1.6318235095212006,
+              "ssr": 1.0023118355543044,
+              "area_crps": 0.034174155443906784,
+              "twcrps4": 0.1770307719707489
+            }
+          }
+        },
+        "CT": {
+          "sst_rmse_ocean": 0.561095278317077,
+          "sst_rmse_reef": 0.526857637446019,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.13329464197158813,
+              "crps_json": 0.13457110852227155,
+              "bs4_x100": 1.0302546421794523,
+              "bs8_x100": 0.14269877978072948,
+              "exp_rmse": 0.5212022169979422,
+              "ssr": 1.0829916456316746,
+              "area_crps": 0.008504106663167477,
+              "twcrps4": 0.02155740186572075
+            },
+            "56": {
+              "crps_npz": 0.2598488926887512,
+              "crps_json": 0.2619216752077098,
+              "bs4_x100": 2.1126469741122254,
+              "bs8_x100": 0.3172965422728231,
+              "exp_rmse": 0.8842927985380552,
+              "ssr": 1.0097721721017592,
+              "area_crps": 0.018550535663962364,
+              "twcrps4": 0.042297568172216415
+            },
+            "84": {
+              "crps_npz": 0.38678744435310364,
+              "crps_json": 0.3895067289068937,
+              "bs4_x100": 2.978936534291136,
+              "bs8_x100": 0.3941033402608355,
+              "exp_rmse": 1.1872138980178266,
+              "ssr": 1.0225368125639462,
+              "area_crps": 0.02788475714623928,
+              "twcrps4": 0.05521699786186218
+            }
+          }
+        },
+        "GBR": {
+          "sst_rmse_ocean": 0.704624949069003,
+          "sst_rmse_reef": 0.7019949989759607,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.24195821583271027,
+              "crps_json": 0.2427916096402658,
+              "bs4_x100": 2.8365944883388132,
+              "bs8_x100": 1.2284896975094386,
+              "exp_rmse": 0.8274284277086501,
+              "ssr": 0.9099107885708297,
+              "area_crps": 0.02723035216331482,
+              "twcrps4": 0.11017473042011261
+            },
+            "56": {
+              "crps_npz": 0.49164631962776184,
+              "crps_json": 0.49323533624595733,
+              "bs4_x100": 6.439307788332724,
+              "bs8_x100": 2.276764781999756,
+              "exp_rmse": 1.49829492600304,
+              "ssr": 0.8922519447366412,
+              "area_crps": 0.06284811347723007,
+              "twcrps4": 0.22363920509815216
+            },
+            "84": {
+              "crps_npz": 0.7215695381164551,
+              "crps_json": 0.7252374038951375,
+              "bs4_x100": 9.29530745722202,
+              "bs8_x100": 3.080813847278042,
+              "exp_rmse": 2.0339122837712846,
+              "ssr": 0.9162422800079669,
+              "area_crps": 0.08790988475084305,
+              "twcrps4": 0.30656927824020386
+            }
+          }
+        },
+        "CAR": {
+          "sst_rmse_ocean": 0.5644807284813098,
+          "sst_rmse_reef": 0.49786251347236965,
+          "npz_keys": [
+            "sst_se",
+            "sst_var",
+            "sst_crps",
+            "dhw_obs",
+            "dhw_fc",
+            "dhw_sd",
+            "dhw_crps",
+            "dhw_twcrps4",
+            "dhw_rank",
+            "p4",
+            "p8",
+            "al1_obs",
+            "p_al1",
+            "al1w_obs",
+            "p_al1w",
+            "dhw_md",
+            "mhw_days_obs",
+            "mhw_days_fc",
+            "mhw_days_md",
+            "mhw_days_crps",
+            "p_mhw",
+            "mhw_ci_obs",
+            "mhw_ci_fc",
+            "mhw_ci_md",
+            "mhw_ci_crps",
+            "area4_obs",
+            "area4_fc",
+            "area4_sd",
+            "area4_md",
+            "area4_crps",
+            "area8_obs",
+            "area8_fc",
+            "area8_sd",
+            "area8_md",
+            "area8_crps",
+            "pool1_crps",
+            "pool2_crps",
+            "es_dhw",
+            "vs_sst",
+            "issue_dates",
+            "leads",
+            "reef_lat",
+            "reef_lon",
+            "n_members",
+            "meta"
+          ],
+          "by_lead": {
+            "28": {
+              "crps_npz": 0.22334621846675873,
+              "crps_json": 0.22183655615586356,
+              "bs4_x100": 2.01364823186984,
+              "bs8_x100": 1.0851086166845594,
+              "exp_rmse": 0.7748155142394151,
+              "ssr": 1.059633079298801,
+              "area_crps": 0.01752093806862831,
+              "twcrps4": 0.1202235221862793
+            },
+            "56": {
+              "crps_npz": 0.47116681933403015,
+              "crps_json": 0.46886162389339525,
+              "bs4_x100": 4.292633504392947,
+              "bs8_x100": 2.698186405619517,
+              "exp_rmse": 1.498670263229022,
+              "ssr": 1.023891506697302,
+              "area_crps": 0.03770925849676132,
+              "twcrps4": 0.2860850691795349
+            },
+            "84": {
+              "crps_npz": 0.737101674079895,
+              "crps_json": 0.7356479275623335,
+              "bs4_x100": 6.914605544861116,
+              "bs8_x100": 4.159710235966634,
+              "exp_rmse": 2.1605539349926883,
+              "ssr": 1.0113964395262538,
+              "area_crps": 0.0635518804192543,
+              "twcrps4": 0.4381907880306244
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "b1_tmdm_5seed": {
+      "four_region": {
+        "28_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.04515246573181292,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.04515246573181292,
+            "ci95": [
+              -0.056241180027321376,
+              -0.03515502354071584
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.04515246573181292,
+            "ci95": [
+              -0.057656146818009825,
+              -0.03573502004131568
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.04515246573181292,
+            "ci95": [
+              -0.05571610668470854,
+              -0.03708690585675513
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "28_BS4": {
+          "n_dates": 3570,
+          "delta": -0.003407015645551446,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.003407015645551446,
+            "ci95": [
+              -0.004490345974125681,
+              -0.0022457436241127816
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.003407015645551446,
+            "ci95": [
+              -0.004523485026503958,
+              -0.0023627827829858384
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.003407015645551446,
+            "ci95": [
+              -0.004342413810646156,
+              -0.0025177299707313996
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "28_BS8": {
+          "n_dates": 3570,
+          "delta": -0.0012908035999135562,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0012908035999135562,
+            "ci95": [
+              -0.001842311168738509,
+              -0.0006929968405242038
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0012908035999135562,
+            "ci95": [
+              -0.001923977745317501,
+              -0.0006825520855933561
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0012908035999135562,
+            "ci95": [
+              -0.001982642285303123,
+              -0.0006850588124403261
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "28_Area4_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.010574753248144352,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.010574753248144352,
+            "ci95": [
+              -0.01297466140514594,
+              -0.008593203013053443
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.010574753248144352,
+            "ci95": [
+              -0.013178490496224464,
+              -0.00873519927009896
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.010574753248144352,
+            "ci95": [
+              -0.013331936993578286,
+              -0.008818928980070046
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "56_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.09036693837735918,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.09036693837735918,
+            "ci95": [
+              -0.12282347607186693,
+              -0.06190601455650042
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.09036693837735918,
+            "ci95": [
+              -0.12575075876098707,
+              -0.06347742349841161
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.09036693837735918,
+            "ci95": [
+              -0.12272103082562784,
+              -0.06653749099336101
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "56_BS4": {
+          "n_dates": 3570,
+          "delta": -0.007487292338350652,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.007487292338350652,
+            "ci95": [
+              -0.010908697857724331,
+              -0.003973896381321717
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.007487292338350652,
+            "ci95": [
+              -0.011313272103069856,
+              -0.004220890504916261
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.007487292338350652,
+            "ci95": [
+              -0.0114828351736848,
+              -0.004506331586303467
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "56_BS8": {
+          "n_dates": 3570,
+          "delta": -0.004007409853382683,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.004007409853382683,
+            "ci95": [
+              -0.005530306945487486,
+              -0.0026309902891805295
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.004007409853382683,
+            "ci95": [
+              -0.005513312186003642,
+              -0.002785742502690131
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.004007409853382683,
+            "ci95": [
+              -0.005166104875515091,
+              -0.0032057019048603386
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "56_Area4_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.024393549992473125,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.024393549992473125,
+            "ci95": [
+              -0.031264052687878026,
+              -0.018335728489352252
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.024393549992473125,
+            "ci95": [
+              -0.032617837937190364,
+              -0.018981783086460913
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.024393549992473125,
+            "ci95": [
+              -0.03401070351442025,
+              -0.018277431204428783
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "84_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.14248434221394676,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.14248434221394676,
+            "ci95": [
+              -0.19862523975446933,
+              -0.08944593368861856
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.14248434221394676,
+            "ci95": [
+              -0.20590694430581402,
+              -0.09083389412649003
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.14248434221394676,
+            "ci95": [
+              -0.2005254196742734,
+              -0.09579465357653885
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "84_BS4": {
+          "n_dates": 3570,
+          "delta": -0.012658683847191122,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.012658683847191122,
+            "ci95": [
+              -0.01876246930099182,
+              -0.006487436521020327
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.012658683847191122,
+            "ci95": [
+              -0.019414898440634848,
+              -0.006269101440086441
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.012658683847191122,
+            "ci95": [
+              -0.019856586434066736,
+              -0.006255485885336103
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "84_BS8": {
+          "n_dates": 3570,
+          "delta": -0.007748638972860236,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.007748638972860236,
+            "ci95": [
+              -0.01113570249885483,
+              -0.005005101115804088
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.007748638972860236,
+            "ci95": [
+              -0.011128216710001394,
+              -0.005236733919551866
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.007748638972860236,
+            "ci95": [
+              -0.010592667617886475,
+              -0.005957428023086562
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        },
+        "84_Area4_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.037752455359754966,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.037752455359754966,
+            "ci95": [
+              -0.04830437232082927,
+              -0.028378773497639245
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.037752455359754966,
+            "ci95": [
+              -0.05052166299273692,
+              -0.0280752686029895
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.037752455359754966,
+            "ci95": [
+              -0.05359524404616294,
+              -0.026625632129835375
+            ],
+            "p_two_sided": 0.0009995002498750624,
+            "n_boot": 2000
+          }
+        }
+      },
+      "per_region": {
+        "SCS_28_CRPS": {
+          "delta": -0.042229730635881424,
+          "dm_p": 2.3737270279529298e-15,
+          "dm_stat": -7.920072201063231,
+          "ci180": [
+            -0.052489418402779965,
+            -0.03198424914227916
+          ]
+        },
+        "CT_28_CRPS": {
+          "delta": -0.06059684604406357,
+          "dm_p": 6.753929856721626e-23,
+          "dm_stat": -9.851483969845631,
+          "ci180": [
+            -0.07367688268922054,
+            -0.05082993394814715
+          ]
+        },
+        "GBR_28_CRPS": {
+          "delta": -0.01524085272103548,
+          "dm_p": 0.18596582115250704,
+          "dm_stat": -1.3226078535862311,
+          "ci180": [
+            -0.04079608712620196,
+            0.005475027106660084
+          ]
+        },
+        "CAR_28_CRPS": {
+          "delta": -0.06254243105649948,
+          "dm_p": 0.0001690391568113171,
+          "dm_stat": -3.76129022304198,
+          "ci180": [
+            -0.10052275373003522,
+            -0.03194045462684598
+          ]
+        },
+        "SCS_28_BS4": {
+          "delta": -0.003457720588235294,
+          "dm_p": 1.3695215157833937e-09,
+          "dm_stat": -6.059021426250757,
+          "ci180": [
+            -0.00467157880339636,
+            -0.002423274903711486
+          ]
+        },
+        "CT_28_BS4": {
+          "delta": -0.0036083721122857743,
+          "dm_p": 6.553579821472126e-12,
+          "dm_stat": -6.86706590580712,
+          "ci180": [
+            -0.004865253905661727,
+            -0.0028765903370756908
+          ]
+        },
+        "GBR_28_BS4": {
+          "delta": -0.0019388196854828882,
+          "dm_p": 0.3216946004868182,
+          "dm_stat": -0.990981527349142,
+          "ci180": [
+            -0.0057200061750243576,
+            0.0018985339550222256
+          ]
+        },
+        "CAR_28_BS4": {
+          "delta": -0.004623150196201828,
+          "dm_p": 5.011451856393024e-07,
+          "dm_stat": -5.025873875376044,
+          "ci180": [
+            -0.006343365299038117,
+            -0.0029611721237228373
+          ]
+        },
+        "SCS_28_BS8": {
+          "delta": -0.0008140741713352007,
+          "dm_p": 0.00016916949794507425,
+          "dm_stat": -3.7610974563278967,
+          "ci180": [
+            -0.0013467601467670404,
+            -0.0004327427637721756
+          ]
+        },
+        "CT_28_BS8": {
+          "delta": -0.00028811020375892293,
+          "dm_p": 0.013499441026030963,
+          "dm_stat": -2.470314239018343,
+          "ci180": [
+            -0.0005500546152600825,
+            -0.00014456954656862761
+          ]
+        },
+        "GBR_28_BS8": {
+          "delta": -0.0012690245935330655,
+          "dm_p": 0.011910708924177867,
+          "dm_stat": -2.514778794163715,
+          "ci180": [
+            -0.002369839715777615,
+            -0.00040283649125411074
+          ]
+        },
+        "CAR_28_BS8": {
+          "delta": -0.0027920054310270363,
+          "dm_p": 0.010369512803187137,
+          "dm_stat": -2.5632574415720355,
+          "ci180": [
+            -0.004851766515389195,
+            -0.000586106713472836
+          ]
+        },
+        "SCS_28_Area4_CRPS": {
+          "delta": -0.009652860462665558,
+          "dm_p": 9.689941027953203e-09,
+          "dm_stat": -5.736068628549077,
+          "ci180": [
+            -0.01302480779694339,
+            -0.0065450094309266425
+          ]
+        },
+        "CT_28_Area4_CRPS": {
+          "delta": -0.012460287660360336,
+          "dm_p": 1.392300201905707e-13,
+          "dm_stat": -7.397062509286317,
+          "ci180": [
+            -0.016104541068354225,
+            -0.010323937066985844
+          ]
+        },
+        "GBR_28_Area4_CRPS": {
+          "delta": -0.010423029772937298,
+          "dm_p": 0.009845411961002398,
+          "dm_stat": -2.581211934676768,
+          "ci180": [
+            -0.019332771303652973,
+            -0.002991445336616978
+          ]
+        },
+        "CAR_28_Area4_CRPS": {
+          "delta": -0.009762835688889027,
+          "dm_p": 7.019157304550083e-07,
+          "dm_stat": -4.960832850577127,
+          "ci180": [
+            -0.01420045986518825,
+            -0.006455825808165393
+          ]
+        },
+        "SCS_56_CRPS": {
+          "delta": -0.09962832182645798,
+          "dm_p": 9.057887331168632e-10,
+          "dm_stat": -6.125183993957821,
+          "ci180": [
+            -0.1336230719456148,
+            -0.06838423911171837
+          ]
+        },
+        "CT_56_CRPS": {
+          "delta": -0.11335404962301254,
+          "dm_p": 4.97817479637701e-15,
+          "dm_stat": -7.827461888052762,
+          "ci180": [
+            -0.14632012421794738,
+            -0.08703826356060032
+          ]
+        },
+        "GBR_56_CRPS": {
+          "delta": -0.0213534664362669,
+          "dm_p": 0.580982670268705,
+          "dm_stat": -0.551949912556856,
+          "ci180": [
+            -0.10497955604212394,
+            0.05211293384181593
+          ]
+        },
+        "CAR_56_CRPS": {
+          "delta": -0.12713190913200378,
+          "dm_p": 0.000903570789485585,
+          "dm_stat": -3.3189485403146866,
+          "ci180": [
+            -0.22026990245524045,
+            -0.06049877179471349
+          ]
+        },
+        "SCS_56_BS4": {
+          "delta": -0.00964953314659197,
+          "dm_p": 1.4417571839785142e-08,
+          "dm_stat": -5.668354154895205,
+          "ci180": [
+            -0.013205298749708216,
+            -0.006474300011671337
+          ]
+        },
+        "CT_56_BS4": {
+          "delta": -0.009373192825517304,
+          "dm_p": 4.6596675266391143e-14,
+          "dm_stat": -7.541115897726166,
+          "ci180": [
+            -0.01192175916905741,
+            -0.007375442734217344
+          ]
+        },
+        "GBR_56_BS4": {
+          "delta": -0.0006597238080014608,
+          "dm_p": 0.9150433217570643,
+          "dm_stat": -0.10667940503305563,
+          "ci180": [
+            -0.013071691295404033,
+            0.010944069288720918
+          ]
+        },
+        "CAR_56_BS4": {
+          "delta": -0.01026671957329187,
+          "dm_p": 2.766660143539878e-06,
+          "dm_stat": -4.687423539159944,
+          "ci180": [
+            -0.014949629672904405,
+            -0.006445866052918966
+          ]
+        },
+        "SCS_56_BS8": {
+          "delta": -0.0020344479458450047,
+          "dm_p": 4.465057048345958e-07,
+          "dm_stat": -5.047980073131411,
+          "ci180": [
+            -0.002878636970413165,
+            -0.0012649401114612512
+          ]
+        },
+        "CT_56_BS8": {
+          "delta": -0.0012118634416132044,
+          "dm_p": 2.219609858813024e-07,
+          "dm_stat": -5.17993688575467,
+          "ci180": [
+            -0.0017372106520699676,
+            -0.0010203018875560978
+          ]
+        },
+        "GBR_56_BS8": {
+          "delta": -0.005328698734928754,
+          "dm_p": 0.005195448314562106,
+          "dm_stat": -2.794659011982669,
+          "ci180": [
+            -0.009617372322570332,
+            -0.0017288669543904544
+          ]
+        },
+        "CAR_56_BS8": {
+          "delta": -0.00745462929114377,
+          "dm_p": 0.0028685639995563927,
+          "dm_stat": -2.981482543845612,
+          "ci180": [
+            -0.013119454541177708,
+            -0.0029140597042781892
+          ]
+        },
+        "SCS_56_Area4_CRPS": {
+          "delta": -0.028158269822597504,
+          "dm_p": 3.607917567613325e-07,
+          "dm_stat": -5.088560461150454,
+          "ci180": [
+            -0.04013725634050252,
+            -0.017243972622564822
+          ]
+        },
+        "CT_56_Area4_CRPS": {
+          "delta": -0.03308790549635887,
+          "dm_p": 9.510829201940958e-16,
+          "dm_stat": -8.033012089387393,
+          "ci180": [
+            -0.04184516366526187,
+            -0.027429854304720332
+          ]
+        },
+        "GBR_56_Area4_CRPS": {
+          "delta": -0.0139137739315629,
+          "dm_p": 0.1765360149299563,
+          "dm_stat": -1.3514978288580535,
+          "ci180": [
+            -0.03718964495261425,
+            0.0035179873068539474
+          ]
+        },
+        "CAR_56_Area4_CRPS": {
+          "delta": -0.022414252161979675,
+          "dm_p": 5.252173997391758e-06,
+          "dm_stat": -4.554454303377446,
+          "ci180": [
+            -0.03367948709431046,
+            -0.0142605359269292
+          ]
+        },
+        "SCS_84_CRPS": {
+          "delta": -0.16601677238941193,
+          "dm_p": 2.9487766157737487e-08,
+          "dm_stat": -5.544451138045104,
+          "ci180": [
+            -0.23091566847722253,
+            -0.1059528811925069
+          ]
+        },
+        "CT_84_CRPS": {
+          "delta": -0.1808929145336151,
+          "dm_p": 8.884687980640971e-14,
+          "dm_stat": -7.456506255365357,
+          "ci180": [
+            -0.23848329489870976,
+            -0.13482861821639888
+          ]
+        },
+        "GBR_84_CRPS": {
+          "delta": -0.024858981370925903,
+          "dm_p": 0.7122571990349654,
+          "dm_stat": -0.3688263013467104,
+          "ci180": [
+            -0.168213086091113,
+            0.11861542302000265
+          ]
+        },
+        "CAR_84_CRPS": {
+          "delta": -0.19816873967647552,
+          "dm_p": 0.004216926047634559,
+          "dm_stat": -2.8614615844480022,
+          "ci180": [
+            -0.3890296042989051,
+            -0.07615400555165086
+          ]
+        },
+        "SCS_84_BS4": {
+          "delta": -0.018095601365546218,
+          "dm_p": 9.058794408910243e-08,
+          "dm_stat": -5.34465796879958,
+          "ci180": [
+            -0.02531974447070495,
+            -0.011183722134687211
+          ]
+        },
+        "CT_84_BS4": {
+          "delta": -0.017119961559892774,
+          "dm_p": 6.1644998835092e-14,
+          "dm_stat": -7.504539334638466,
+          "ci180": [
+            -0.021835158273658926,
+            -0.012896524436387459
+          ]
+        },
+        "GBR_84_BS4": {
+          "delta": 0.0015992837352332245,
+          "dm_p": 0.8745021631257628,
+          "dm_stat": 0.1579424302826921,
+          "ci180": [
+            -0.01970612640436609,
+            0.02277646066918615
+          ]
+        },
+        "CAR_84_BS4": {
+          "delta": -0.01701845619855872,
+          "dm_p": 0.00019524221256465063,
+          "dm_stat": -3.725094312401271,
+          "ci180": [
+            -0.028031311529980934,
+            -0.008360351333540033
+          ]
+        },
+        "SCS_84_BS8": {
+          "delta": -0.004391583508403361,
+          "dm_p": 3.4984145856818256e-06,
+          "dm_stat": -4.639152134916543,
+          "ci180": [
+            -0.006330141624358077,
+            -0.002483279864028945
+          ]
+        },
+        "CT_84_BS8": {
+          "delta": -0.0033101083175205563,
+          "dm_p": 5.029072510109775e-16,
+          "dm_stat": -8.110792372063708,
+          "ci180": [
+            -0.004197972376114424,
+            -0.0027664572885605855
+          ]
+        },
+        "GBR_84_BS8": {
+          "delta": -0.008461115424430642,
+          "dm_p": 0.02431612989163266,
+          "dm_stat": -2.2520972051282384,
+          "ci180": [
+            -0.016598275774304286,
+            -0.0007004752818246917
+          ]
+        },
+        "CAR_84_BS8": {
+          "delta": -0.01483174864108639,
+          "dm_p": 0.005989789511112662,
+          "dm_stat": -2.7483398132311656,
+          "ci180": [
+            -0.029717471246483173,
+            -0.0051948764155992835
+          ]
+        },
+        "SCS_84_Area4_CRPS": {
+          "delta": -0.04573523998260498,
+          "dm_p": 1.0510888144815364e-06,
+          "dm_stat": -4.881824313993138,
+          "ci180": [
+            -0.06636363098909312,
+            -0.025835855001640352
+          ]
+        },
+        "CT_84_Area4_CRPS": {
+          "delta": -0.05719388276338577,
+          "dm_p": 1.6983486525595606e-17,
+          "dm_stat": -8.51276444312806,
+          "ci180": [
+            -0.07174910937043961,
+            -0.04729046819568547
+          ]
+        },
+        "GBR_84_Area4_CRPS": {
+          "delta": -0.015405653975903988,
+          "dm_p": 0.28448784109311276,
+          "dm_stat": -1.0702921181144887,
+          "ci180": [
+            -0.04770127505710501,
+            0.011065124244779977
+          ]
+        },
+        "CAR_84_Area4_CRPS": {
+          "delta": -0.032675039023160934,
+          "dm_p": 0.00010849105052930213,
+          "dm_stat": -3.8707723993557273,
+          "ci180": [
+            -0.0523247588402464,
+            -0.01716178577679184
+          ]
+        }
+      }
+    },
+    "b3_twcrps_5seed": {
+      "four_region": {
+        "28_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.004161347378962961,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.004161347378962961,
+            "ci95": [
+              -0.006702137871607632,
+              -0.0012069833038545242
+            ],
+            "p_two_sided": 0.0029985007496251873,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.004161347378962961,
+            "ci95": [
+              -0.006734481258075048,
+              -0.0007862187290525907
+            ],
+            "p_two_sided": 0.0069965017491254375,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.004161347378962961,
+            "ci95": [
+              -0.007256020572325795,
+              -0.00041236904879331454
+            ],
+            "p_two_sided": 0.01999000499750125,
+            "n_boot": 2000
+          }
+        },
+        "28_TWCRPS4": {
+          "n_dates": 3570,
+          "delta": -0.0023353646640898672,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0023353646640898672,
+            "ci95": [
+              -0.0043438557978821265,
+              -0.0002542068054377347
+            ],
+            "p_two_sided": 0.021989005497251374,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0023353646640898672,
+            "ci95": [
+              -0.0043652043945325006,
+              -2.2769194081171576e-05
+            ],
+            "p_two_sided": 0.04697651174412794,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0023353646640898672,
+            "ci95": [
+              -0.004747414966804753,
+              0.00020166216789133294
+            ],
+            "p_two_sided": 0.08395802098950525,
+            "n_boot": 2000
+          }
+        },
+        "28_BS4": {
+          "n_dates": 3570,
+          "delta": -0.0004453665478679552,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0004453665478679552,
+            "ci95": [
+              -0.0007564069206414655,
+              -8.654239872101055e-05
+            ],
+            "p_two_sided": 0.01199400299850075,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0004453665478679552,
+            "ci95": [
+              -0.0007550052900011782,
+              -4.462441064101062e-05
+            ],
+            "p_two_sided": 0.02498750624687656,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0004453665478679552,
+            "ci95": [
+              -0.0008134760945389579,
+              -4.760786268055928e-06
+            ],
+            "p_two_sided": 0.04297851074462768,
+            "n_boot": 2000
+          }
+        },
+        "28_BS8": {
+          "n_dates": 3570,
+          "delta": -0.00014653283164066413,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.00014653283164066413,
+            "ci95": [
+              -0.0003113935260207882,
+              7.176125805924951e-05
+            ],
+            "p_two_sided": 0.22788605697151423,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.00014653283164066413,
+            "ci95": [
+              -0.00030468131972828384,
+              9.164394198420353e-05
+            ],
+            "p_two_sided": 0.29185407296351823,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.00014653283164066413,
+            "ci95": [
+              -0.0003291909820081274,
+              0.00010664223129149756
+            ],
+            "p_two_sided": 0.3828085957021489,
+            "n_boot": 2000
+          }
+        },
+        "28_Area4_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.00047762115656288604,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.00047762115656288604,
+            "ci95": [
+              -0.0009310611552975962,
+              3.3730570274303736e-05
+            ],
+            "p_two_sided": 0.07796101949025487,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.00047762115656288604,
+            "ci95": [
+              -0.0009445592993388639,
+              0.00012059212777308369
+            ],
+            "p_two_sided": 0.14592703648175911,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.00047762115656288604,
+            "ci95": [
+              -0.0010244460734934017,
+              0.0001665517473074692
+            ],
+            "p_two_sided": 0.16891554222888555,
+            "n_boot": 2000
+          }
+        },
+        "56_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.011359233650625852,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.011359233650625852,
+            "ci95": [
+              -0.01761860623304236,
+              -0.004133327403926429
+            ],
+            "p_two_sided": 0.0029985007496251873,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.011359233650625852,
+            "ci95": [
+              -0.018545559833408044,
+              -0.0026912844750588303
+            ],
+            "p_two_sided": 0.0029985007496251873,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.011359233650625852,
+            "ci95": [
+              -0.02013559636361511,
+              -0.0018645073855048755
+            ],
+            "p_two_sided": 0.01199400299850075,
+            "n_boot": 2000
+          }
+        },
+        "56_TWCRPS4": {
+          "n_dates": 3570,
+          "delta": -0.006775171579713409,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.006775171579713409,
+            "ci95": [
+              -0.01219282356559935,
+              -0.0014132175312754213
+            ],
+            "p_two_sided": 0.010994502748625687,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.006775171579713409,
+            "ci95": [
+              -0.012600263661324714,
+              -0.0003430805698078418
+            ],
+            "p_two_sided": 0.03498250874562719,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.006775171579713409,
+            "ci95": [
+              -0.014159331407465952,
+              0.00018214110654351352
+            ],
+            "p_two_sided": 0.05997001499250375,
+            "n_boot": 2000
+          }
+        },
+        "56_BS4": {
+          "n_dates": 3570,
+          "delta": -0.0010190497351130585,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0010190497351130585,
+            "ci95": [
+              -0.0017249477158436807,
+              -0.0001787908565162001
+            ],
+            "p_two_sided": 0.013993003498250875,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0010190497351130585,
+            "ci95": [
+              -0.00176643757535115,
+              -3.663582353741741e-05
+            ],
+            "p_two_sided": 0.03498250874562719,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0010190497351130585,
+            "ci95": [
+              -0.001873854233883301,
+              4.071615103173453e-05
+            ],
+            "p_two_sided": 0.06196901549225387,
+            "n_boot": 2000
+          }
+        },
+        "56_BS8": {
+          "n_dates": 3570,
+          "delta": -0.00047096999341524786,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.00047096999341524786,
+            "ci95": [
+              -0.0008974603566566361,
+              4.068195871464768e-05
+            ],
+            "p_two_sided": 0.079960019990005,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.00047096999341524786,
+            "ci95": [
+              -0.0008790550229493673,
+              0.00010971229399434376
+            ],
+            "p_two_sided": 0.15792103948025987,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.00047096999341524786,
+            "ci95": [
+              -0.0009445222610996205,
+              0.00014752312016075165
+            ],
+            "p_two_sided": 0.21489255372313842,
+            "n_boot": 2000
+          }
+        },
+        "56_Area4_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.0009365492766734327,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0009365492766734327,
+            "ci95": [
+              -0.0019166933115087356,
+              0.00025905328730734624
+            ],
+            "p_two_sided": 0.13793103448275862,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0009365492766734327,
+            "ci95": [
+              -0.001995864780550015,
+              0.0004415058736918545
+            ],
+            "p_two_sided": 0.23088455772113944,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0009365492766734327,
+            "ci95": [
+              -0.002260333726069932,
+              0.0005344698456013162
+            ],
+            "p_two_sided": 0.22488755622188905,
+            "n_boot": 2000
+          }
+        },
+        "84_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.017831940085584027,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.017831940085584027,
+            "ci95": [
+              -0.030048556611197003,
+              -0.004532657584311353
+            ],
+            "p_two_sided": 0.0079960019990005,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.017831940085584027,
+            "ci95": [
+              -0.03164210245810668,
+              -0.0011681639278389613
+            ],
+            "p_two_sided": 0.030984507746126936,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.017831940085584027,
+            "ci95": [
+              -0.034772187017751525,
+              -0.0009008928828093494
+            ],
+            "p_two_sided": 0.030984507746126936,
+            "n_boot": 2000
+          }
+        },
+        "84_TWCRPS4": {
+          "n_dates": 3570,
+          "delta": -0.009579517837019432,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.009579517837019432,
+            "ci95": [
+              -0.01974392326905062,
+              0.00023784688831450377
+            ],
+            "p_two_sided": 0.057971014492753624,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.009579517837019432,
+            "ci95": [
+              -0.021835841991486405,
+              0.0020872545660598645
+            ],
+            "p_two_sided": 0.12393803098450774,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.009579517837019432,
+            "ci95": [
+              -0.022884477113568648,
+              0.0020870587055190183
+            ],
+            "p_two_sided": 0.1549225387306347,
+            "n_boot": 2000
+          }
+        },
+        "84_BS4": {
+          "n_dates": 3570,
+          "delta": -0.0015984584112316228,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0015984584112316228,
+            "ci95": [
+              -0.0027300692073385048,
+              -0.000224316664572413
+            ],
+            "p_two_sided": 0.022988505747126436,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0015984584112316228,
+            "ci95": [
+              -0.0029055870545500956,
+              6.08883143995247e-05
+            ],
+            "p_two_sided": 0.06696651674162919,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0015984584112316228,
+            "ci95": [
+              -0.0031813286474758375,
+              0.000268180465596228
+            ],
+            "p_two_sided": 0.08895552223888056,
+            "n_boot": 2000
+          }
+        },
+        "84_BS8": {
+          "n_dates": 3570,
+          "delta": -0.0006020690888961084,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0006020690888961084,
+            "ci95": [
+              -0.0015019138127778538,
+              0.0003073727905810077
+            ],
+            "p_two_sided": 0.23888055972013994,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0006020690888961084,
+            "ci95": [
+              -0.0016755237670839109,
+              0.0004686674210524753
+            ],
+            "p_two_sided": 0.36481759120439783,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0006020690888961084,
+            "ci95": [
+              -0.0017629950633791902,
+              0.0005272399014663493
+            ],
+            "p_two_sided": 0.42978510744627685,
+            "n_boot": 2000
+          }
+        },
+        "84_Area4_CRPS": {
+          "n_dates": 3570,
+          "delta": -0.0014487630411790136,
+          "boot90": {
+            "block_days": 90,
+            "delta": -0.0014487630411790136,
+            "ci95": [
+              -0.0031113682263210463,
+              0.000659124900149812
+            ],
+            "p_two_sided": 0.19990004997501248,
+            "n_boot": 2000
+          },
+          "boot180": {
+            "block_days": 180,
+            "delta": -0.0014487630411790136,
+            "ci95": [
+              -0.003501473608715554,
+              0.0011047829341592225
+            ],
+            "p_two_sided": 0.3378310844577711,
+            "n_boot": 2000
+          },
+          "boot365": {
+            "block_days": 365,
+            "delta": -0.0014487630411790136,
+            "ci95": [
+              -0.004033589058690394,
+              0.0012491529195393274
+            ],
+            "p_two_sided": 0.33983008495752126,
+            "n_boot": 2000
+          }
+        }
+      },
+      "per_region": {
+        "SCS_28_CRPS": {
+          "delta": -0.00373938400298357,
+          "dm_p": 0.0010344595031166603,
+          "dm_stat": -3.280983078204895,
+          "ci180": [
+            -0.0065778925107013685,
+            -0.0015044868500048787
+          ]
+        },
+        "CT_28_CRPS": {
+          "delta": -0.0014688975643366575,
+          "dm_p": 0.1923291259848675,
+          "dm_stat": -1.3037198291759704,
+          "ci180": [
+            -0.0036865444750780775,
+            0.0007160087741675699
+          ]
+        },
+        "GBR_28_CRPS": {
+          "delta": -0.00481024757027626,
+          "dm_p": 0.1642522933776701,
+          "dm_stat": -1.3909114068032813,
+          "ci180": [
+            -0.011323438756053959,
+            0.0022457314688215115
+          ]
+        },
+        "CAR_28_CRPS": {
+          "delta": -0.0066268593072891235,
+          "dm_p": 0.1548760480930911,
+          "dm_stat": -1.4225175924166709,
+          "ci180": [
+            -0.015103062115918732,
+            0.0026762139603968616
+          ]
+        },
+        "SCS_28_TWCRPS4": {
+          "delta": -0.0009443971212022007,
+          "dm_p": 0.07829314637601542,
+          "dm_stat": -1.7606766538131218,
+          "ci180": [
+            -0.002248524745904556,
+            0.00010401220340720652
+          ]
+        },
+        "CT_28_TWCRPS4": {
+          "delta": -0.0002637198194861412,
+          "dm_p": 0.287679711710225,
+          "dm_stat": -1.0632254762974325,
+          "ci180": [
+            -0.0005525654249960334,
+            0.000246362830561644
+          ]
+        },
+        "GBR_28_TWCRPS4": {
+          "delta": -0.0031226465944200754,
+          "dm_p": 0.06991280347750514,
+          "dm_stat": -1.812475193841249,
+          "ci180": [
+            -0.006562310868182175,
+            0.00021131837602499947
+          ]
+        },
+        "CAR_28_TWCRPS4": {
+          "delta": -0.005010694731026888,
+          "dm_p": 0.20270341768812783,
+          "dm_stat": -1.273887136985113,
+          "ci180": [
+            -0.012769455117450458,
+            0.0027541403951619504
+          ]
+        },
+        "SCS_28_BS4": {
+          "delta": -0.00024110498366013074,
+          "dm_p": 0.07275810524162186,
+          "dm_stat": -1.794345090815851,
+          "ci180": [
+            -0.0005608114131069094,
+            1.857015201914043e-05
+          ]
+        },
+        "CT_28_BS4": {
+          "delta": -0.00015168500195777236,
+          "dm_p": 0.23655943625949583,
+          "dm_stat": -1.1836303111578947,
+          "ci180": [
+            -0.0003652656122933044,
+            9.382824030149686e-05
+          ]
+        },
+        "GBR_28_BS4": {
+          "delta": -0.0008676384956156375,
+          "dm_p": 0.15825209648870175,
+          "dm_stat": -1.4109746241816514,
+          "ci180": [
+            -0.0020893840722430272,
+            0.0002781289485903056
+          ]
+        },
+        "CAR_28_BS4": {
+          "delta": -0.0005210377102382802,
+          "dm_p": 0.1671543536746466,
+          "dm_stat": -1.3814053765694179,
+          "ci180": [
+            -0.0010507434113513248,
+            0.00021402836327262176
+          ]
+        },
+        "SCS_28_BS8": {
+          "delta": -7.495769140989728e-05,
+          "dm_p": 0.15999642491308574,
+          "dm_stat": -1.4050835842817346,
+          "ci180": [
+            -0.00019399900064192343,
+            3.065592903828194e-05
+          ]
+        },
+        "CT_28_BS8": {
+          "delta": 1.0772454142947501e-05,
+          "dm_p": 0.5162921211961127,
+          "dm_stat": 0.6490715634697739,
+          "ci180": [
+            -1.5249387725520314e-05,
+            5.102761870877381e-05
+          ]
+        },
+        "GBR_28_BS8": {
+          "delta": -0.00019365218913652415,
+          "dm_p": 0.31955353465081193,
+          "dm_stat": -0.99537577810867,
+          "ci180": [
+            -0.0005664740420624771,
+            0.00021819826775819023
+          ]
+        },
+        "CAR_28_BS8": {
+          "delta": -0.00032829390015918245,
+          "dm_p": 0.34646185900587545,
+          "dm_stat": -0.9414742891705986,
+          "ci180": [
+            -0.0008699934165571513,
+            0.0004201038861304432
+          ]
+        },
+        "SCS_28_Area4_CRPS": {
+          "delta": -0.0001250046188943088,
+          "dm_p": 0.5867801771038345,
+          "dm_stat": -0.543507865105312,
+          "ci180": [
+            -0.0006578585858553073,
+            0.00032282346896152583
+          ]
+        },
+        "CT_28_Area4_CRPS": {
+          "delta": -0.00020448181021492928,
+          "dm_p": 0.22834121791721684,
+          "dm_stat": -1.2046428222265377,
+          "ci180": [
+            -0.0004946914876789592,
+            0.00010696641082235014
+          ]
+        },
+        "GBR_28_Area4_CRPS": {
+          "delta": -0.0006999553879722953,
+          "dm_p": 0.35798137853320244,
+          "dm_stat": -0.9192183431781785,
+          "ci180": [
+            -0.00230186728436902,
+            0.0007143278271778044
+          ]
+        },
+        "CAR_28_Area4_CRPS": {
+          "delta": -0.0008810427971184254,
+          "dm_p": 0.17246610836412413,
+          "dm_stat": -1.364322433636182,
+          "ci180": [
+            -0.0018781513393678257,
+            0.0004110196080045888
+          ]
+        },
+        "SCS_56_CRPS": {
+          "delta": -0.007937079295516014,
+          "dm_p": 0.013757414482677466,
+          "dm_stat": -2.4635358287742384,
+          "ci180": [
+            -0.01581423775947374,
+            -0.0013150979452418348
+          ]
+        },
+        "CT_56_CRPS": {
+          "delta": -0.0019571813754737377,
+          "dm_p": 0.371140369270447,
+          "dm_stat": -0.8943393178505316,
+          "ci180": [
+            -0.005678344397475456,
+            0.002689603713797443
+          ]
+        },
+        "GBR_56_CRPS": {
+          "delta": -0.01565255969762802,
+          "dm_p": 0.07090551963955749,
+          "dm_stat": -1.8060820791704444,
+          "ci180": [
+            -0.0331573875026204,
+            0.0016930238190464122
+          ]
+        },
+        "CAR_56_CRPS": {
+          "delta": -0.019890110939741135,
+          "dm_p": 0.07548814089749521,
+          "dm_stat": -1.777487042378131,
+          "ci180": [
+            -0.04372418046951092,
+            0.002222156780396421
+          ]
+        },
+        "SCS_56_TWCRPS4": {
+          "delta": -0.0027844272553920746,
+          "dm_p": 0.09589976695229827,
+          "dm_stat": -1.6650651082313388,
+          "ci180": [
+            -0.006916782432577171,
+            0.0005651183325239626
+          ]
+        },
+        "CT_56_TWCRPS4": {
+          "delta": -0.0008510843617841601,
+          "dm_p": 0.3023198124986626,
+          "dm_stat": -1.0314714017122664,
+          "ci180": [
+            -0.0014242433767923633,
+            0.0007296801023344991
+          ]
+        },
+        "GBR_56_TWCRPS4": {
+          "delta": -0.00758732296526432,
+          "dm_p": 0.15670525888441844,
+          "dm_stat": -1.4162399634477039,
+          "ci180": [
+            -0.01904005593113429,
+            0.0030896490143688497
+          ]
+        },
+        "CAR_56_TWCRPS4": {
+          "delta": -0.015877852216362953,
+          "dm_p": 0.10838185292344445,
+          "dm_stat": -1.6055089146050165,
+          "ci180": [
+            -0.03686226246843123,
+            0.0036118966933937494
+          ]
+        },
+        "SCS_56_BS4": {
+          "delta": -0.00036772292250233436,
+          "dm_p": 0.38312985281162826,
+          "dm_stat": -0.8721439491112406,
+          "ci180": [
+            -0.001346482551353875,
+            0.0004576774042950511
+          ]
+        },
+        "CT_56_BS4": {
+          "delta": -5.260101352368908e-05,
+          "dm_p": 0.8425655287636573,
+          "dm_stat": -0.19861294236548507,
+          "ci180": [
+            -0.00045704801577889213,
+            0.0005069021476198002
+          ]
+        },
+        "GBR_56_BS4": {
+          "delta": -0.0025092482645232006,
+          "dm_p": 0.0679352490164738,
+          "dm_stat": -1.8254360786135195,
+          "ci180": [
+            -0.005280018444198331,
+            0.000197498496681278
+          ]
+        },
+        "CAR_56_BS4": {
+          "delta": -0.00114662673990301,
+          "dm_p": 0.14616693315072454,
+          "dm_stat": -1.4532046800367446,
+          "ci180": [
+            -0.002447305753248436,
+            0.00044024115703550137
+          ]
+        },
+        "SCS_56_BS8": {
+          "delta": -0.00018965919701213817,
+          "dm_p": 0.23203618122273506,
+          "dm_stat": -1.195130156813453,
+          "ci180": [
+            -0.0005740405068277312,
+            0.0001257120973389355
+          ]
+        },
+        "CT_56_BS8": {
+          "delta": -4.6464150176199514e-05,
+          "dm_p": 0.6166002823995559,
+          "dm_stat": -0.500674413395537,
+          "ci180": [
+            -8.2984840441553e-05,
+            0.00011957000542152339
+          ]
+        },
+        "GBR_56_BS8": {
+          "delta": -0.0006047480133357691,
+          "dm_p": 0.27256810474616167,
+          "dm_stat": -1.097167666333389,
+          "ci180": [
+            -0.0017384909296599077,
+            0.0005034701210647303
+          ]
+        },
+        "CAR_56_BS8": {
+          "delta": -0.0010430086131368848,
+          "dm_p": 0.2237948067591614,
+          "dm_stat": -1.2164992232445553,
+          "ci180": [
+            -0.002386195178787374,
+            0.0006200311829026763
+          ]
+        },
+        "SCS_56_Area4_CRPS": {
+          "delta": -4.344894932728494e-06,
+          "dm_p": 0.9961599162717557,
+          "dm_stat": -0.004812849805445575,
+          "ci180": [
+            -0.002009647452735991,
+            0.0018361432926737116
+          ]
+        },
+        "CT_56_Area4_CRPS": {
+          "delta": 0.00021864289010409266,
+          "dm_p": 0.6315775049979366,
+          "dm_stat": 0.47950768131577826,
+          "ci180": [
+            -0.00046863490562641045,
+            0.0011859930425574881
+          ]
+        },
+        "GBR_56_Area4_CRPS": {
+          "delta": -0.0018682657973840833,
+          "dm_p": 0.21335940962885314,
+          "dm_stat": -1.2443808985667772,
+          "ci180": [
+            -0.004905285261207031,
+            0.0013152244866706238
+          ]
+        },
+        "CAR_56_Area4_CRPS": {
+          "delta": -0.0020922289695590734,
+          "dm_p": 0.10919676176856223,
+          "dm_stat": -1.601813929886562,
+          "ci180": [
+            -0.004492871046385996,
+            0.0005573837376081879
+          ]
+        },
+        "SCS_84_CRPS": {
+          "delta": -0.011816700920462608,
+          "dm_p": 0.0393744675464185,
+          "dm_stat": -2.060251880049914,
+          "ci180": [
+            -0.025842219936830845,
+            0.00035925742515099767
+          ]
+        },
+        "CT_84_CRPS": {
+          "delta": -0.0002452388289384544,
+          "dm_p": 0.9497100050804814,
+          "dm_stat": -0.06307095212215004,
+          "ci180": [
+            -0.0054749080822378594,
+            0.008161525467924431
+          ]
+        },
+        "GBR_84_CRPS": {
+          "delta": -0.01908595860004425,
+          "dm_p": 0.16911043769253187,
+          "dm_stat": -1.3750677623436902,
+          "ci180": [
+            -0.04670696955700199,
+            0.011678332066192185
+          ]
+        },
+        "CAR_84_CRPS": {
+          "delta": -0.040179863572120667,
+          "dm_p": 0.03939692385381901,
+          "dm_stat": -2.060016914304252,
+          "ci180": [
+            -0.08890000618219963,
+            0.0002237468905047558
+          ]
+        },
+        "SCS_84_TWCRPS4": {
+          "delta": -0.0039012643974274397,
+          "dm_p": 0.20871601858914623,
+          "dm_stat": -1.2571038904576617,
+          "ci180": [
+            -0.011427484972630006,
+            0.002395789333677705
+          ]
+        },
+        "CT_84_TWCRPS4": {
+          "delta": 0.00020068365847691894,
+          "dm_p": 0.8915741198509819,
+          "dm_stat": 0.13631265521553537,
+          "ci180": [
+            -0.0007201114505291222,
+            0.0031338916015749663
+          ]
+        },
+        "GBR_84_TWCRPS4": {
+          "delta": -0.002094507683068514,
+          "dm_p": 0.8069549432019558,
+          "dm_stat": -0.2443562229925598,
+          "ci180": [
+            -0.018010432455849913,
+            0.017044185345441335
+          ]
+        },
+        "CAR_84_TWCRPS4": {
+          "delta": -0.032522983849048615,
+          "dm_p": 0.056855780752443436,
+          "dm_stat": -1.9044178925731414,
+          "ci180": [
+            -0.07508159784736915,
+            0.0019232784413597951
+          ]
+        },
+        "SCS_84_BS4": {
+          "delta": -0.00032647496498599464,
+          "dm_p": 0.6753174991328097,
+          "dm_stat": -0.41886130348049955,
+          "ci180": [
+            -0.002114728532037815,
+            0.0013147263436624637
+          ]
+        },
+        "CT_84_BS4": {
+          "delta": 0.0004614271783982411,
+          "dm_p": 0.3434253360773388,
+          "dm_stat": 0.9474189549510378,
+          "ci180": [
+            -5.918337597135633e-05,
+            0.0014983435998727449
+          ]
+        },
+        "GBR_84_BS4": {
+          "delta": -0.003708687279259531,
+          "dm_p": 0.06725111556767771,
+          "dm_stat": -1.8299921306755857,
+          "ci180": [
+            -0.008101180842581598,
+            0.0003455527931281189
+          ]
+        },
+        "CAR_84_BS4": {
+          "delta": -0.0028200985790792087,
+          "dm_p": 0.03300694247676606,
+          "dm_stat": -2.131998833218583,
+          "ci180": [
+            -0.005549718369589025,
+            7.425123821554999e-05
+          ]
+        },
+        "SCS_84_BS8": {
+          "delta": -0.0002618828781512605,
+          "dm_p": 0.41334429218365665,
+          "dm_stat": -0.8180225832689537,
+          "ci180": [
+            -0.0010364548684056955,
+            0.0003502807320845004
+          ]
+        },
+        "CT_84_BS8": {
+          "delta": 0.00010538792129755124,
+          "dm_p": 0.49589922157285693,
+          "dm_stat": 0.6809561746268303,
+          "ci180": [
+            9.392071680822838e-06,
+            0.00042362446490693044
+          ]
+        },
+        "GBR_84_BS8": {
+          "delta": 0.0004025183442942393,
+          "dm_p": 0.6312371126229117,
+          "dm_stat": 0.4799863309854911,
+          "ci180": [
+            -0.0010925481775590673,
+            0.0022563361791727533
+          ]
+        },
+        "CAR_84_BS8": {
+          "delta": -0.0026542997430249638,
+          "dm_p": 0.0845618149887083,
+          "dm_stat": -1.724809467576483,
+          "ci180": [
+            -0.006187575508589999,
+            0.0004407288417845107
+          ]
+        },
+        "SCS_84_Area4_CRPS": {
+          "delta": 3.7731042539235204e-05,
+          "dm_p": 0.9828766387993967,
+          "dm_stat": 0.021462598323627482,
+          "ci180": [
+            -0.004053099594185461,
+            0.003912568316155619
+          ]
+        },
+        "CT_84_Area4_CRPS": {
+          "delta": 0.0015136490110307932,
+          "dm_p": 0.11737396468014473,
+          "dm_stat": 1.5658917367598333,
+          "ci180": [
+            0.00026735387219427965,
+            0.003649103566143666
+          ]
+        },
+        "GBR_84_Area4_CRPS": {
+          "delta": -0.0030984655022621155,
+          "dm_p": 0.19101865056062273,
+          "dm_stat": -1.3075716126533927,
+          "ci180": [
+            -0.008289829779448275,
+            0.002017637914501601
+          ]
+        },
+        "CAR_84_Area4_CRPS": {
+          "delta": -0.004247966688126326,
+          "dm_p": 0.04912877820349786,
+          "dm_stat": -1.967472370282426,
+          "ci180": [
+            -0.008735236157056441,
+            0.000397588889662491
+          ]
+        }
+      }
+    }
+  }
+}
